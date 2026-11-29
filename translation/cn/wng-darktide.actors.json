@@ -1,0 +1,892 @@
+{
+  "label": "角色（暗潮：夺回）",
+  "mapping": {
+    "description": "system.notes",
+    "items": {
+      "path": "items",
+      "converter": "document",
+      "documentType": "Item",
+      "cardinality": "many",
+      "mapping": {
+        "description": "system.description",
+        "effects": {
+          "path": "effects",
+          "converter": "document",
+          "documentType": "ActiveEffect",
+          "cardinality": "many",
+          "fallbackPolicy": "source-first"
+        }
+      },
+      "fallbackPolicy": "source-first"
+    }
+  },
+  "entries": {
+    "2PLqNLRLzprbZzhm": {
+      "name": "格尔塔·弗莱格",
+      "description": "<p>格尔塔是位年近七十、举止沉着的妇人，众人对她既敬又怕。她的嗓音自带一股发号施令的威势，任何星界军上尉都会羡慕。只要客人还肯把钱交到她手里，她既能当酒保、当掮客，也能听人诉苦。</p>",
+      "items": {
+        "4LDRS3XZixDROQss": {
+          "description": "<p>帝国社会的底层渣滓，行事游离于其他派系之外，而且往往也在法律之外。</p>"
+        },
+        "JzadCalLNK4VvCCg": {
+          "name": "攀爬专家",
+          "description": "<p>所有攀爬检定获得＋2奖励标识。</p><p></p>",
+          "effects": {
+            "cYoDjlYYbOeij0CO": {
+              "name": "攀爬专家"
+            }
+          }
+        },
+        "Mnn9AfOHilLG4eX4": {
+          "name": "衣物",
+          "description": "<p>常见的衣物包括宗教礼服、制服或防护工作服。人们很少能自由挑选衣着，因为穿什么取决于他们侍奉帝国的职责。</p><p>效果：稀有度较高的衣物是地位的象征。在进行社交技能检定时，视情况可能提供少量加成，例如说服或影响力获得＋1奖励骰。</p>"
+        },
+        "ObxeoJUwQCgr7OGK": {
+          "name": "护甲"
+        },
+        "VSD8jikjw7iPwZ10": {
+          "name": "人类"
+        },
+        "XtuTyJg9BF4xj4aM": {
+          "name": "热熔枪",
+          "description": "<p>热熔枪别名“炊具”或“聚变枪”。这件步枪大小的热熔武器较为笨重，常在前线用于轻松击穿工事与重型载具。空气沸腾的嘶声和随即传来的塑钢爆燃声，是无数坦克乘员最后听到的声音。</p>"
+        }
+      },
+      "effects": {
+        "LaZyvLEKTj9YpwJk": {
+          "name": "负伤"
+        },
+        "z5T4I9yvo4QudKvz": {
+          "name": "中毒"
+        }
+      }
+    },
+    "32BLOtp9CVJbhUAb": {
+      "name": "导航者泽拉克·马扎拉",
+      "description": "<p>泽拉克·马扎拉是导航者马扎拉家族的成员，被借调至审判庭。调查特提恩巢都期间，她是审判官格伦迪尔随从团的一员。察觉他们正在搜寻的科技可能具有何种性质后，她主动加入第一支特工小队。</p><p>这件事上，她最终效忠的仍是导航者贵族；虚空算盘既是对他们尊严不可容忍的冒犯，也威胁着他们的权势。她决意摧毁这件装置，哪怕不得不遗憾地牺牲审判庭其他忠诚仆从，也要确保目标实现。</p><p>她是第四章那架女武神上不幸遇难小队的一员，但在撞击瞬间被甩出机外，逃离了残骸。她身负重伤，爬到网格区后昏迷，被认出她权威标志的踏刃者救起。她苏醒后不久，叛徒就开始袭击网格区。她竭尽所能抵抗，却虚弱得无法使用亚空间之眼。</p><p>她尚未恢复全部实力，也清楚自己资源有限。马扎拉最终想让特工们尽可能承担艰难工作，再抢先一步亲手摧毁装置。</p><p>马扎拉是个身形纤细、已近晚年的秃头女人，举止自尊自傲，绝不容忍轻蔑。除额头上的第三只眼外，她还有几处不太明显的变异：扁浅的鼻子与过长的手指。战斗时，她能用第三只眼释放毁灭性的力量，但这会令她精疲力竭。</p>",
+      "items": {
+        "0neyrGBiNbkj7Cn6": {
+          "name": "护甲"
+        },
+        "6MMiSwzc8uzTPhOz": {
+          "name": "精工打造激光手枪",
+          "description": "<p>这些升级版激光手枪有繁复的雕刻、珍稀的用料与诗意的名字，威力与美感兼备。爱面子的贵族和鸿运当头的枪手都会特意订制它们，以便迅速、体面、干脆地了结私人纠纷。</p>"
+        },
+        "8XLCJmbSJA4N0VX9": {
+          "name": "邪眼",
+          "description": "<p>敌人宣告攻击时，马扎拉可迫使其进行DN 7惊骇检定。</p>"
+        },
+        "EjdmB7gpflAvEJfs": {
+          "description": "<p>掌握绝对权力的隐秘组织，负责对抗帝国最重大的威胁：异端、异形与恶魔。</p>"
+        },
+        "VDIZkRvrJ4CxFex5": {
+          "name": "亚空间感应",
+          "description": "<p>亚空间感应：马扎拉可以用警觉感知灵能、巫术或恶魔实体及力量。</p>"
+        },
+        "eFYSvDqkPJMTTx5F": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷2d6。</p>"
+        },
+        "jlNipxUv7m2Q1xkC": {
+          "name": "亚空间抗性",
+          "description": "<p>亚空间抗性：所有针对马扎拉使用的灵能或巫术能力，其 DN +3。</p>",
+          "effects": {
+            "D9EMd7awLtGwPvxT": {
+              "name": "亚空间抗性"
+            }
+          }
+        },
+        "mXRxyaWzD8dG9MGo": {
+          "description": "<p>横跨百万多个世界的人类星际帝国，由神圣泰拉的帝皇统治。</p>"
+        },
+        "nIlplFNKK1aBc0Ot": {
+          "description": "<p>人类中某些变异支系，例如高大壮硕、忠诚无比的欧格林，因其用途获准在帝国部分地方享有公民身份。这些变种人被称为亚人。</p>"
+        },
+        "shuQ7DPAxsd940yH": {
+          "description": "<p>由获准存在的人类变种人组成的古老贵族世家。成员均拥有遗传能力，可在亚空间变幻的潮汐中为虚空舰导航，引领舰船穿越以太之海。</p>"
+        },
+        "uCth7GgLa2WweS8t": {
+          "name": "亚空间之眼",
+          "effects": {
+            "peQU9GTkXc6abpyh": {
+              "name": "惊骇"
+            }
+          }
+        }
+      }
+    },
+    "3PIK54L2kvet3UgH": {
+      "name": "卡尔·内夫特",
+      "description": "<p>卡尔·内夫特肩膀宽阔，盛年已逝，却仍能轻松爬上通风井。他擅长组织人手，也极以自己的淤泥刮削者为荣。似乎从没什么能令他满意；含糊地哼一声，已是他主动给出的最高赞许。</p><p>刮削者知道，批评就是他表达关爱的方式：对不值得的人，他根本不会浪费时间。</p>",
+      "items": {
+        "74dHffeqH5Wvtdtn": {
+          "name": "人类"
+        },
+        "L4rEWWNPuEy11Q54": {
+          "description": "<p>帝国社会的底层渣滓，行事游离于其他派系之外，而且往往也在法律之外。</p>"
+        },
+        "NEuqFLb0t5azLDfp": {
+          "name": "衣物",
+          "description": "<p>常见的衣物包括宗教礼服、制服或防护工作服。人们很少能自由挑选衣着，因为穿什么取决于他们侍奉帝国的职责。</p><p>效果：稀有度较高的衣物是地位的象征。在进行社交技能检定时，视情况可能提供少量加成，例如说服或影响力获得＋1奖励骰。</p>"
+        },
+        "QI1saLiYZd63FtBP": {
+          "name": "护甲"
+        },
+        "iBrEq80MFK3mmec9": {
+          "name": "工业钝器",
+          "description": "<p>这些武器由采矿、冶炼、建筑等重工业工具改装而来。它们原本用来扭转、掰断、钳住或切割塑钢，用来对付血肉和骨骼同样有效。</p>"
+        },
+        "yQDiczCdnsDPanmL": {
+          "name": "攀爬专家",
+          "description": "<p>所有攀爬检定获得＋2奖励标识。</p><p></p>",
+          "effects": {
+            "cYoDjlYYbOeij0CO": {
+              "name": "攀爬专家"
+            }
+          }
+        }
+      }
+    },
+    "BWflnaSbbVdIb8Ji": {
+      "name": "瓦尔加伦，疫源虫群的化身",
+      "description": "<p>@UUID[Compendium.wng-darktide.journals.JournalEntry.I2LukCwVwzi6Na8q.JournalEntryPage.0TOTc5qUnLmcvJWy]{瓦尔加伦现身}</p>",
+      "items": {
+        "3aOJchIKZeq1kcKu": {
+          "name": "亵渎形态（腐化）",
+          "description": "<p>目睹瓦尔加伦的人必须分别进行<strong>DN 5恐惧检定和</strong><strong>DN 7腐化检定</strong>。</p>",
+          "effects": {
+            "h0NmVsJSaNIx7FqQ": {
+              "name": "亵渎形态"
+            }
+          }
+        },
+        "3qJo5B6qL9NMiVeO": {
+          "name": "诞育邪恶",
+          "description": "<p>孳生邪物：瓦尔加伦能从丑恶肿胀的躯体中产出污秽恶魔。创造一个新的孵化疱需要全回合动作。除非特工在其下个行动轮前对新疱造成 10 点承伤，否则疱便破裂，生出下列之一：三群纳垢灵（第 109 页）；两只@UUID[Compendium.wng-core.actors.Actor.ZRluoThqFE2wJaFd]{瘟疫使者}（《怒火与荣耀》规则书，第 350 页）；或一只@UUID[Compendium.wng-darktide.actors.Actor.m7GjYMfvXUPS6vew]{腐蝇}（第 109 页）。新恶魔可从悬吊镇及周围任意位置的脓疱中出现。 @UUID[Compendium.wng-darktide.actors.Actor.OEU5gml1C2zX4F4N]{纳垢灵群}</p>"
+        },
+        "Bi3aXLuOM7ODSowV": {
+          "name": "胆汁喷射",
+          "description": "<p>花费1点毁灭，令瓦尔加伦躯体中央冒出滴着毒液的巨口，发起一次远程攻击。该巨口视为处于悬吊镇内外任意目标的短射程内：</p><p>10＋1 ED／AP −3／射速－／喷火、施加（中毒5）、亚空间武器。</p>",
+          "effects": {
+            "887afWfQUfQxhdgX": {
+              "name": "中毒 5"
+            }
+          }
+        },
+        "FHNiyAop1b3tHhMJ": {
+          "description": "<p>混沌诸神的军队与信徒。</p>"
+        },
+        "IRlW2IX9T9DdHK1R": {
+          "description": "<p>瘟疫之神是毁灭大能之一，掌管疾病、腐朽与熵。</p>"
+        },
+        "JlXOkyUzz744fMm0": {
+          "name": "窒息毛团",
+          "description": "<p>花费1点毁灭，以瓦尔加伦的身体淹没悬吊镇的一名敌人，对其发起一次近战攻击：</p><p>14＋1 ED／施加（束缚5）、亚空间武器。目标在束缚期间还会@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#suffocation]{窒息}。</p>",
+          "effects": {
+            "yRrLLPBpDlR5p59m": {
+              "name": "束缚 5"
+            }
+          }
+        },
+        "SQ3bwLAkDRUDOWvX": {
+          "name": "冠军",
+          "description": "<p>勇士：瓦尔加伦可使用毁灭动作，并拥有 5 点个人毁灭点。</p>"
+        },
+        "atOH7rYzqb8Qp42D": {
+          "name": "歼灭的设计者",
+          "description": "<p>瓦尔加伦每个行动轮开始时，GM获得2点毁灭。</p>"
+        },
+        "cYoDRtwPvEjZHT14": {
+          "description": "<p>你是灵能者，能引导亚空间的原始能量。拥有此关键词时，你：</p><ul><li>掌握@UUID[Compendium.wng-core.journals.JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#universal-psychic-discipline]{通用灵能者能力}。</li><li>可以花费XP学习灵能。</li><li>可以花费XP提升灵能精通技能。</li></ul><p>无人确知一个人如何成为灵能者。有人天生具有这种扭曲天赋，有人则因暴露于亚空间而受诅咒。成为灵能者会彻底改变角色，你会变得强大、令人畏惧，在帝国甚至可能不具合法身份。选择此关键词前，请与GM及同桌玩家商量。</p>"
+        },
+        "jB5Y07D8JqbRleek": {
+          "description": "<p>这些原生于非物质界的扭曲生物被称为恶魔，据说由亚空间能量构成。</p>"
+        },
+        "st8Dgjw0MQimmVWU": {
+          "name": "亵渎形态（恐惧）",
+          "description": "<p>目睹瓦尔加伦的人必须分别进行<strong>DN 5恐惧检定和</strong><strong>DN 7腐化检定</strong>。</p>",
+          "effects": {
+            "h0NmVsJSaNIx7FqQ": {
+              "name": "亵渎形态"
+            }
+          }
+        }
+      }
+    },
+    "GuH9PHGMNeKE23tc": {
+      "name": "网格跳跃兽",
+      "description": "<p>没人确切知道这些六足节肢动物来自何方：有人说它们是从群星间带来的异星生物，也有人说它们是原生生命，被巢都的有毒环境彻底变异。无论真相如何，它们都是适应力很强的伏击捕食者，主要捕食害兽。它们以强壮的尾巴固定在牢固表面，再猛然冲出藏身处，用尖刺丛生的腿攫住猎物。网格区底面是跃蛛极佳的藏身处；它们依靠塑钢的震动感知接近的猎物。</p><p>网格跳跃兽死后，可通过 <strong>DN 3 生存（意志）或调查（智力）检定搜寻其巢穴</strong>。成功即可找到以往受害者遗留、缠在蛛网中的细小贵重饰物，价值 1 点财富。</p>",
+      "items": {
+        "B3ulz6QBLeUdanAu": {
+          "description": "<p>缺乏人类自我意识和高等智慧的生物。</p>"
+        },
+        "JiCglLu8Izfppwpq": {
+          "name": "外骨骼"
+        },
+        "P4qDh7BLC2jNhXdp": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷3d6。</p>"
+        },
+        "PS5zd1ZgFixcwWgb": {
+          "name": "跳跃兽擒抱",
+          "description": "<p>战吼：跃蛛对一个目标发起擒抱。若成功，它会自动将大型或更小的生物拖到网格缆索下方，带进黏稠的巢穴。</p>"
+        },
+        "Rya6kV6gjw2bJrcx": {
+          "name": "网格伏击者",
+          "description": "<p>网格伏击者：在网格区，跃蛛在自己的行动轮开始时完全隐蔽于缆索下。当敌人进入其攻击范围，它进行潜行（敏捷）检定，获得 +4d6 奖励。</p>"
+        },
+        "UtBbqYClJyLGiqZs": {
+          "name": "剧毒撕咬",
+          "effects": {
+            "zbmZ49zaBtFKRpeT": {
+              "name": "中毒"
+            }
+          }
+        },
+        "kf7dDVNexuZ1Mlzv": {
+          "name": "盘绕／解绕",
+          "description": "<p>跳跃兽用尾巴带着自身和至多一个被擒抱的目标，在构成网格的塑钢缆索上方或下方移动。</p>"
+        }
+      }
+    },
+    "OEU5gml1C2zX4F4N": {
+      "name": "纳垢灵",
+      "items": {
+        "PPELN0E7vu2IbzwK": {
+          "name": "骇人形态",
+          "description": "<p>能看见此威胁的生物均须进行DN 2恐惧检定。</p>"
+        },
+        "VWkkKUuy0xIpkyZg": {
+          "description": "<p>混沌诸神的军队与信徒。</p>"
+        },
+        "YCaZDsNtLjPkqiLH": {
+          "name": "染疫爪牙",
+          "effects": {
+            "0V40ITFSSNfBYJZ2": {
+              "name": "中毒"
+            }
+          }
+        },
+        "lHSm6IyGlv7MEWMX": {
+          "description": "<p>这些原生于非物质界的扭曲生物被称为恶魔，据说由亚空间能量构成。</p>"
+        },
+        "xKnkRVL9goCO0kZN": {
+          "name": "恶魔毅力",
+          "description": "<p>恶魔可对致命伤投掷毅力骰。被毅力抵消的承伤直接忽略，而非转化为震慑。</p>",
+          "effects": {
+            "1XLGYkx5nC1F1wGT": {
+              "name": "恶魔毅力"
+            }
+          }
+        },
+        "xtljZUCbfIdhSW5e": {
+          "name": "捣蛋鬼",
+          "description": "<p>捣蛋鬼：纳垢灵让一切变得复杂。它们一出现场景，任何掷骰结果只要含两个或更多 1，就触发怒火异变。具有“纳垢”关键词的角色不受此效果影响。</p>"
+        }
+      }
+    },
+    "PwRDHKluNDGy1ZID": {
+      "name": "莫门汀贤者",
+      "description": "<p>教团领袖通常被称为莫门汀贤者，坐在锻造之父号驾驶室的巨大黄铜王座上，在神圣沉思者机组与电力耦合器环绕中发号施令。唯有此人能够批准更改神圣时刻表、决定如何分配欧姆弥赛亚的恩赐，或授权锻造之父号进入灾变区。</p>",
+      "items": {
+        "B4m37hy1LZrfwOUT": {
+          "name": "欧姆弥赛亚之斧"
+        },
+        "Kft3OlVc15yBIjjo": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷4d6。</p>"
+        },
+        "Sb46Ivsa6Q4mxzjN": {
+          "description": "<p>横跨百万多个世界的人类星际帝国，由神圣泰拉的帝皇统治。</p>"
+        },
+        "j0iqNuqFD5kp2ZDx": {
+          "name": "护甲"
+        },
+        "rsQZohNJg42SwW9U": {
+          "name": "沉思者联接",
+          "description": "<p>操纵锻造之父号导航或修复它的所有检定获得＋3d6。</p>"
+        },
+        "tOwCb5sdcjFpm2qn": {
+          "description": "<p>机械教的信徒。这个以火星为基地的机械教派为帝国提供先进技术，并守护其运作方式的神圣知识。</p>"
+        }
+      }
+    },
+    "RYrurxlC4GED9KOV": {
+      "name": "特提恩第3033团",
+      "description": "<p>行星防卫部队通常只能获得劣质的军用剩余装备，其质量差到不配发给星界军。他们的训练往往也乏善可陈，依靠数量优势压倒敌人。由于缺乏监督和统合，行星防卫部队往往容易腐化，特提恩第 3033 团就是如此。改变心智的有毒化学品，以及扩音系统中播放的疯狂颂唱，令这些曾经自豪的巢都守护者陷入疯狂，沦为纳垢的炮灰。他们挤在运转不良的巢都爬行车里，被派去猎杀审判庭特工，防止后者破坏计划。尽管他们病得几乎要死，却被注射了大量战斗药剂，甚至要过一阵才会意识到自己已经死亡。</p>",
+      "items": {
+        "ANtytStuOc7UgYug": {
+          "name": "无视伤痛",
+          "description": "<p>无视伤势：此集群直到完成本回合的行动后，才承受所受伤亡的影响。</p>"
+        },
+        "GKyyvaEmgYBYdOf6": {
+          "name": "锈蚀重型机枪",
+          "description": "<p>这种大型弹链供弹实弹武器既能倾泻密集压制火力，也能扫倒成排的步兵。</p>",
+          "effects": {
+            "A5YplBJrfXxAEESR": {
+              "name": "锈蚀重型机枪"
+            }
+          }
+        },
+        "Nh6ZlHwH18YTl1jb": {
+          "name": "古老激光枪",
+          "description": "<p>激光枪是人类制造和改装最多的武器。标准配发的火星型激光枪遍布帝国，此外还有数不清的其他型号。其外形和特性各异，却都有共同的祖先。</p>"
+        },
+        "RcRxb5bpgwSFjdPc": {
+          "description": "<p>混沌诸神的军队与信徒。</p>"
+        },
+        "abOrnY8p51wB2J66": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷3d6。</p>"
+        },
+        "l7Gf5ahHctCxLdAH": {
+          "description": "<p>犯罪、亵渎或背叛帝皇之光者，皆被称为异端。</p>"
+        },
+        "tEfuguYUWHHglm2K": {
+          "name": "斧"
+        },
+        "z8MOsmmveQKQbm0U": {
+          "name": "护甲"
+        }
+      }
+    },
+    "d7KxWGoHNULxzXfr": {
+      "name": "机械獒犬",
+      "items": {
+        "1TbplwZV3WYZkQEk": {
+          "description": "<p>机械教的信徒。这个以火星为基地的机械教派为帝国提供先进技术，并守护其运作方式的神圣知识。</p>"
+        },
+        "a7q8zrv0aaa55wyu": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷3d6。此威胁可以对致命伤进行毅力掷骰。</p>"
+        },
+        "c1eM1YGFaqKckprQ": {
+          "description": "<p>横跨百万多个世界的人类星际帝国，由神圣泰拉的帝皇统治。</p>"
+        },
+        "n4bi25fSJ9Khijb0": {
+          "name": "机械修会",
+          "effects": {
+            "3gu2QU1siM35vWLr": {
+              "name": "影响力"
+            },
+            "QxACMDrWy4IMaczF": {
+              "name": "承伤上限"
+            },
+            "T2WttvogMEF2Hv2v": {
+              "name": "信念"
+            },
+            "ep4GDbA8wstoZdBL": {
+              "name": "财富"
+            },
+            "kLSAvX57tyNiI9NG": {
+              "name": "决心"
+            },
+            "mTqOWL17lCoHG9dX": {
+              "name": "毅力"
+            }
+          }
+        },
+        "qm5s46dtxuokou86": {
+          "name": "装甲板"
+        },
+        "t4uv0tNHRAbsGFEF": {
+          "name": "塑钢撕咬"
+        },
+        "wwyz9d7kccnzitwe": {
+          "name": "直取咽喉！",
+          "description": "<p>机械獒犬向最近的目标冲锋并使用塑钢撕咬。若造成至少1点承伤，目标陷入@UUID[Compendium.wng-core.journals.FWVnJvg0Gy7IMzO7.JournalEntryPage.Jd7WNdMDKbRKRUZw]{流血}和@UUID[Compendium.wng-core.journals.FWVnJvg0Gy7IMzO7.JournalEntryPage.eusBKHM8P62pDFdj]{倒地}。</p>"
+        }
+      }
+    },
+    "dWhJXPhBiTBpiMkb": {
+      "name": "普里米拉·范·格雷利克",
+      "description": "<h4>普里米拉·范·格雷利克</h4><p>普里米拉出身特提恩贵族家族，幼年为躲避暗杀被带到悬吊镇。母亲陪她同行，计划培养她，准备凯旋归来。但母亲不久便去世，她回到闪耀尖塔的一切可能也随之消逝——只有梦想仍然活着。</p><p>普里米拉是强硬的谈判者，对蠢人毫无耐心。她最终想彻底控制悬吊镇，让E07重回作为特提恩强大货运设施的辉煌年代。计划已筹备数十年。她相信，只要对蛇栈这种关乎特提恩命脉的系统掌握足够控制，就能以此为筹码，重返闪耀、没有烟霾的上巢，夺回家族产业。</p><p>得知特工为审判官效命，普里米拉便热切地想尽己所能协助任务——但从不会不索取回报。审判官的青睐是银河最稀有的资源之一，会让她面对特提恩贵族家族时拥有惊人的筹码。就连曾逼她逃到悬吊镇的敌对家族那些奸诈刺客，也再碰不到她。</p>",
+      "items": {
+        "60V0ke8XJJDIpWsa": {
+          "name": "衣物",
+          "description": "<p>常见的衣物包括宗教礼服、制服或防护工作服。人们很少能自由挑选衣着，因为穿什么取决于他们侍奉帝国的职责。</p><p>效果：稀有度较高的衣物是地位的象征。在进行社交技能检定时，视情况可能提供少量加成，例如说服或影响力获得＋1奖励骰。</p>"
+        },
+        "CryGsg8qIlKtNHVA": {
+          "name": "针刺手枪",
+          "description": "<p>这种镖枪采用精巧、稀有而复杂的机构，容易隐藏。它将剧毒物质与激光技术结合，可悄无声息地解决敌人。</p>",
+          "effects": {
+            "0a9bdTHCCaWHebE3": {
+              "name": "中毒 [4]"
+            }
+          }
+        },
+        "VrfzTco0GHwUHVMw": {
+          "description": "<p>帝国社会的底层渣滓，行事游离于其他派系之外，而且往往也在法律之外。</p>"
+        },
+        "hjzNn8RbqwCDnGUE": {
+          "description": "<p>横跨百万多个世界的人类星际帝国，由神圣泰拉的帝皇统治。</p>"
+        },
+        "ynFUb0XFlxncsHoK": {
+          "name": "幕后指挥",
+          "description": "<p>若普里米拉将被一次攻击命中，她可以让3米内的一名手下代为承受命中。</p>"
+        }
+      }
+    },
+    "e6NQ7ShpnFIFV8Sg": {
+      "name": "恶魔宿主",
+      "description": "<h3>@UUID[Compendium.wng-darktide.journals.JournalEntry.v1oVJWlRAKs71Zjo.JournalEntryPage.bTbQMojLxXQOyztr#the-sludge-works]{污泥工坊}</h3>",
+      "items": {
+        "2hT7aSDnJRMQZSJs": {
+          "name": "致命殒灭",
+          "description": "<p>致命之死：随着宿主死亡，被缚于崩解凡躯中的恶魔获释，先释放一股亚空间能量，随后尖叫着被逐回非物质界。</p><p>亚空间爆炸：6 +6 ED / 剧痛、爆炸（6）。</p>"
+        },
+        "MZFR4B6xhAXrk3XN": {
+          "name": "亚空间之握",
+          "description": "<p>恶魔宿主同一时间只能以这种方式束缚一个目标。</p>",
+          "effects": {
+            "vaZhouMfXAYAjKaD": {
+              "name": "束缚"
+            }
+          }
+        },
+        "SAmWVLcnz712v7w6": {
+          "name": "冠军",
+          "description": "<p>冠军：此威胁可使用毁灭动作，并拥有1点个人毁灭点。 @UUID[Compendium.wng-core.journals.JournalEntry.FYd32lHvjRlznKYW.JournalEntryPage.QZoh4jSs4Az3EJQr#ruin-actions]{毁灭动作}</p>"
+        },
+        "bPQNP8EwR81pdLz1": {
+          "name": "亵渎凝视"
+        },
+        "cX7LMCyHmbelvYmO": {
+          "name": "疯狂低语",
+          "description": "<p>癫狂低语：特提恩巢都中的恶魔宿主都是破碎的东西，是将恶魔怒焰束缚于脆弱凡人肉体的邪恶实验产物。人们往往未见其形，先闻其声；低语会折磨所有听见它的人。听见此威胁声音的任何人都必须进行<strong>DN 3恐惧检定</strong>。</p>",
+          "effects": {
+            "igGQL4UpWuOF3oPw": {
+              "name": "恐惧"
+            }
+          }
+        },
+        "cjRdoJWBiDVI2eB0": {
+          "description": "<p>犯罪、亵渎或背叛帝皇之光者，皆被称为异端。</p>"
+        },
+        "elnOJ4gnPk8EWGch": {
+          "name": "恶魔形态",
+          "description": "<p>被囚于脆弱人形内的恶魔狂怒涌出，催生可怕变异，崩解凡躯的裂缝渗出诡异能量。恶魔宿主立即出现在目标身旁并发动攻击，目标通常是引起其注意的人。其抗性增加4，并能以速度10飞行。</p>"
+        },
+        "j2OszwiduRPEAezS": {
+          "description": "<p>这些原生于非物质界的扭曲生物被称为恶魔，据说由亚空间能量构成。</p>"
+        },
+        "qPO3NbqDyv8FHp7h": {
+          "name": "恶魔毅力",
+          "description": "<p>花费1点毁灭，掷7d6。毅力抵消的承伤直接忽略，无须转化为震慑。</p>",
+          "effects": {
+            "uyXAk8lJMfNgcqcN": {
+              "name": "恶魔毅力"
+            }
+          }
+        }
+      }
+    },
+    "haGs0SXbqHBTNXTu": {
+      "name": "蛇栈掠行兽",
+      "description": "<h4>蛇栈掠行兽</h4><p>蛇栈掠行兽是蝙蝠般的杂食动物，主要以井壁黏液为生。它们免疫未经处理黏液的毒性，用干黏液作护甲，甚至将其存进腺体喷吐敌人。但只有吃到营养更丰富的食物——比如几近无穷供应的巢都渣滓肉——才能繁殖。掠行兽翼展超过3米，长着秃鹫般凶狠的喙，能像咬碎骨头一样轻易啄裂硬化黏液。狩猎时，它们发出得名的古怪嗡转声，是一种回声定位。令人不安的是，这些生物高度群居，通常会成群协调捕猎。</p>",
+      "items": {
+        "O1ZEWM0vOtpTeryQ": {
+          "name": "掠翼",
+          "description": "<p>嗡转：掠行兽第一次攻击的命中检定获得＋3奖励标识。</p>",
+          "effects": {
+            "BrbOdk1QnKtlGgT7": {
+              "name": "首次攻击的奖励标识"
+            }
+          }
+        },
+        "UFhOPO1BKyNnIsru": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷4d6。</p>"
+        },
+        "XflAruq3uleCUjGB": {
+          "name": "外骨骼"
+        },
+        "kdNpIV5nlquykd4D": {
+          "name": "钩爪"
+        },
+        "li1HJSAJCIa1MPe6": {
+          "name": "黏液腺",
+          "effects": {
+            "Zb2AQ5b7ZXLQmig0": {
+              "name": "中毒 3"
+            }
+          }
+        },
+        "v47gil8HLHPy2nuA": {
+          "description": "<p>缺乏人类自我意识和高等智慧的生物。</p>"
+        },
+        "z8SoXWcR1c8wCX5n": {
+          "name": "协作猎手",
+          "description": "<p>集群发起擒抱时，对抗力量检定获得＋2奖励标识。</p>",
+          "effects": {
+            "ZeevOiX2xO5XyVyB": {
+              "name": "协作猎手"
+            }
+          }
+        }
+      }
+    },
+    "l4EV2hOOLB3XGxVL": {
+      "name": "奈克苏姆·莱沃·普里玛",
+      "items": {
+        "1nZZFQ5P6QVJXdSO": {
+          "name": "伺服臂",
+          "description": "<p>用于搬运和操纵重物的巨爪。使用时获得＋4力量。战斗中可将@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#brace]{架稳}作为自由动作。</p>",
+          "effects": {
+            "oYwM8DmOpXkLeGlW": {
+              "name": "伺服臂"
+            }
+          }
+        },
+        "5KZs2HpAdEyW3VcO": {
+          "name": "机械触手",
+          "description": "<p>奈克苏姆可在其行动轮用机械触手攻击四次，免受多重攻击惩罚。</p>"
+        },
+        "AgrSG5OutVI8NxSf": {
+          "name": "护甲"
+        },
+        "DElrUaB4IxoY5U2X": {
+          "name": "机械修会",
+          "effects": {
+            "3gu2QU1siM35vWLr": {
+              "name": "影响力"
+            },
+            "QxACMDrWy4IMaczF": {
+              "name": "承伤上限"
+            },
+            "T2WttvogMEF2Hv2v": {
+              "name": "信念"
+            },
+            "ep4GDbA8wstoZdBL": {
+              "name": "财富"
+            },
+            "kLSAvX57tyNiI9NG": {
+              "name": "决心"
+            },
+            "mTqOWL17lCoHG9dX": {
+              "name": "毅力"
+            }
+          }
+        },
+        "EBViM5UtoGVUfRdT": {
+          "name": "冠军",
+          "description": "<p>冠军：此威胁可使用毁灭动作，并拥有2点个人毁灭点。</p>"
+        },
+        "LdeZN13sTGNrHs45": {
+          "name": "辐射",
+          "description": "<p>奈克苏姆的身体具有很强的放射性。</p><p>在奈克苏姆10米以内结束行动轮的生物须进行DN 5坚韧检定。失败时受到[[/r 1d3]]点致命伤、[[/r 1d6]]点震慑伤害，并陷入@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}1回合。</p>",
+          "effects": {
+            "KZVC04IbDtOvIJCm": {
+              "name": "蹒跚"
+            }
+          }
+        },
+        "LoHZY7RiXzHhWQuj": {
+          "name": "抓握机械触手",
+          "description": "<p>奈克苏姆用多根机械触手缠住目标。目标必须通过DN 7体能（力量）检定，否则陷入束缚。每回合一次，奈克苏姆可将受束缚目标朝任意方向移动至多5米。</p>",
+          "effects": {
+            "oyI6sFxmgs6VylSP": {
+              "name": "束缚"
+            }
+          }
+        },
+        "Rlf8HrN1kR6u37or": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷7d6。</p>"
+        },
+        "UUyxNWybtKImyfAC": {
+          "description": "<p>机械教的信徒。这个以火星为基地的机械教派为帝国提供先进技术，并守护其运作方式的神圣知识。</p>"
+        },
+        "WSdfHEDIUfawoUTR": {
+          "name": "伺服臂",
+          "description": "<p>机械触手是自脊柱上移植的支架伸出的人工肢体。机械修会广泛使用这类大型义体。每条触手均由意识控制且有专门用途，操纵多条往往需要数十年训练。获得机械触手时，从下列选项中选一项。</p><h5>弹道机械触手</h5><p>功能相当于由自身生理机能供能的@UUID[Compendium.wng-core.items.STrmO2xhRZgClDSR]{激光手枪}，不消耗弹药，也无需装填。</p><h5>探索机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.ao9aV67Lzcvi03KR]{鸟卜仪}。用于导航或追踪的生存（意志）检定获得＋1奖励骰。</p><h5>医疗机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.mSS6bpYoQb4KilrW]{医疗包}及@UUID[Compendium.wng-core.items.eVKhnZo0ekm7DobY]{诊断仪}。医疗（智力）检定获得＋1奖励骰。战斗中可用简单动作注射毒素、镇静剂或兴奋剂。给不配合的目标注射须进行对抗先攻检定。</p><h5>光学机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.r90GCd2rWEA26HJY]{远视瞄具}和@UUID[Compendium.wng-core.items.Kw7pOJGegudTy9J5]{猎物感应护目镜}。警觉（智力）检定获得＋1奖励骰，并可作显微检查。</p><h5>伺服臂</h5><p>用于搬运和操纵重物的巨爪。使用时获得＋4力量。战斗中可将@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#brace]{架稳}作为自由动作。你也可将其作为近战武器使用，数据如下：</p><p>@UUID[Compendium.wng-core.items.MYkAkn0Dye79EdmW]{伺服臂}</p><h5>多用途机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.JjxTSDKzy37hRIGd]{复合工具}。</p><p>科技（智力）检定获得＋1奖励骰。</p>",
+          "effects": {
+            "1eeiIXG2Nywc9veN": {
+              "name": "光学机械触手"
+            },
+            "POSuqXYJWu0KyheR": {
+              "name": "多用途机械触手"
+            },
+            "eHsZ4mGNwmNoXcQy": {
+              "name": "伺服臂"
+            },
+            "k0bMT7DlFhKNhMQU": {
+              "name": "探索机械触手"
+            },
+            "nVbrSGwEcJPXLZnJ": {
+              "name": "机械触手"
+            },
+            "pUjbPRdXONCiobAd": {
+              "name": "弹道机械触手"
+            },
+            "uvYBhub5KAqEmQfh": {
+              "name": "医疗机械触手"
+            }
+          }
+        },
+        "a2m529bDzy0KEFNk": {
+          "name": "激光手枪",
+          "description": "<p>激光手枪小巧、易用、可靠，是无数人的首选佩枪。这种不起眼的武器在帝国的战场和小巷里噼啪作响，常成为大人物与平民手中最后的防线，是抗拒黑暗的最后一星火光。</p>"
+        },
+        "fuq8sscCtYbfwUFi": {
+          "name": "人类"
+        },
+        "mmAdZ0DtR0QMz30c": {
+          "name": "散射根除射线"
+        },
+        "qUqMbXGq7bG6nSIu": {
+          "description": "<p>横跨百万多个世界的人类星际帝国，由神圣泰拉的帝皇统治。</p>"
+        },
+        "xhG3GUSmLSQU3PfM": {
+          "name": "弹道机械触手",
+          "description": "<p>机械触手是自脊柱上移植的支架伸出的人工肢体。机械修会广泛使用这类大型义体。每条触手均由意识控制且有专门用途，操纵多条往往需要数十年训练。获得机械触手时，从下列选项中选一项。</p><h5>弹道机械触手</h5><p>功能相当于由自身生理机能供能的@UUID[Compendium.wng-core.items.STrmO2xhRZgClDSR]{激光手枪}，不消耗弹药，也无需装填。</p><h5>探索机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.ao9aV67Lzcvi03KR]{鸟卜仪}。用于导航或追踪的生存（意志）检定获得＋1奖励骰。</p><h5>医疗机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.mSS6bpYoQb4KilrW]{医疗包}及@UUID[Compendium.wng-core.items.eVKhnZo0ekm7DobY]{诊断仪}。医疗（智力）检定获得＋1奖励骰。战斗中可用简单动作注射毒素、镇静剂或兴奋剂。给不配合的目标注射须进行对抗先攻检定。</p><h5>光学机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.r90GCd2rWEA26HJY]{远视瞄具}和@UUID[Compendium.wng-core.items.Kw7pOJGegudTy9J5]{猎物感应护目镜}。警觉（智力）检定获得＋1奖励骰，并可作显微检查。</p><h5>伺服臂</h5><p>用于搬运和操纵重物的巨爪。使用时获得＋4力量。战斗中可将@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.FdSACtJyk0BX6k8g#brace]{架稳}作为自由动作。你也可将其作为近战武器使用，数据如下：</p><p>@UUID[Compendium.wng-core.items.MYkAkn0Dye79EdmW]{伺服臂}</p><h5>多用途机械触手</h5><p>功能相当于@UUID[Compendium.wng-core.items.JjxTSDKzy37hRIGd]{复合工具}。</p><p>科技（智力）检定获得＋1奖励骰。</p>",
+          "effects": {
+            "1eeiIXG2Nywc9veN": {
+              "name": "光学机械触手"
+            },
+            "POSuqXYJWu0KyheR": {
+              "name": "多用途机械触手"
+            },
+            "eHsZ4mGNwmNoXcQy": {
+              "name": "伺服臂"
+            },
+            "k0bMT7DlFhKNhMQU": {
+              "name": "探索机械触手"
+            },
+            "nVbrSGwEcJPXLZnJ": {
+              "name": "机械触手"
+            },
+            "pUjbPRdXONCiobAd": {
+              "name": "弹道机械触手"
+            },
+            "uvYBhub5KAqEmQfh": {
+              "name": "医疗机械触手"
+            }
+          }
+        }
+      }
+    },
+    "lmaD1sVKTsfjmSNG": {
+      "name": "莫门汀技术神甫",
+      "description": "<h4>莫门汀修会</h4><p>近一千年前，一群机械神甫深入蛇栈黑暗，肩负唯一的神圣任务：确保锻造之父号持续运转。这辆机车通行便利，其他交通方式无可比拟；即使铁领不断发生逐级蔓延的故障，它仍是维修和维持铁领运作的关键。教团尽职守护数千年，却也在孤立中愈发封闭执迷：任何事都不得扰乱神圣时刻表，锻造之父号必须永远运转。没有它，铁领必然失灵，整个特提恩都会窒息而死。欧姆弥赛亚很少将礼物赐到蛇栈如此深处，因此每当得知E07号货运电梯下降，教团便急忙将锻造之父号开来，接收至关重要的维修资源。</p><p>由于依靠克隆补充人员，机械神甫的相貌举止相似得令人不安，只能凭制服上的细微差别，以及莫门汀修会每名成员佩戴的高度个性化、装饰华美的计时器加以区分。一人死去，就会培育另一人替代。只要锻造之父号还在，新成员的来源便相对有保障。</p><p>教团另一大执念是时间。他们维护着详尽的神圣时刻表，努力严格遵守，唯有绝对必要才肯修改。这对合理分配铁领各聚落的资源、维持刃行者补给至关重要。</p>",
+      "items": {
+        "3yQvUyTa3oi9Ymz2": {
+          "name": "敬畏项圈",
+          "description": "<p>与铁环区平民进行所有社交检定时，获得＋3d6。</p>"
+        },
+        "9Ya9V6Wj5H8gCygS": {
+          "name": "护甲"
+        },
+        "LjyblPdLXjaQwgiF": {
+          "name": "电弧手枪",
+          "description": "<p>护教军游骑兵青睐的微型电弧武器，能在近距离释放猛烈的集中能量。</p>"
+        },
+        "WpnJtROhEwGakXcH": {
+          "description": "<p>机械教的信徒。这个以火星为基地的机械教派为帝国提供先进技术，并守护其运作方式的神圣知识。</p>"
+        },
+        "oBPm95wq02Aq9LFk": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷4d6。</p>"
+        }
+      }
+    },
+    "m7GjYMfvXUPS6vew": {
+      "name": "腐蝇",
+      "description": "<p>最危险的是腐蝇（第 101 页）：瘟疫使者骑在恶心的腐蝇背上，借巨大的虫翼从污水湖升起。它们追上电梯并保持速度，以充满病毒的爆炸头颅轰击悬吊镇。</p>",
+      "items": {
+        "DWuC1ApvRISBFK0N": {
+          "name": "污秽口器",
+          "effects": {
+            "riJKJzW8UMqO6S65": {
+              "name": "中毒 2"
+            }
+          }
+        },
+        "L8dQHn71UGsJ2V9z": {
+          "name": "骇人形态",
+          "description": "<p>能看见此威胁的生物均须进行一次DN 4恐惧检定。</p>"
+        },
+        "dAvd9CHq1CwKyu4r": {
+          "name": "恶魔毅力",
+          "description": "<p>花费1点毁灭，掷7d6。毅力抵消的承伤直接忽略，无须转化为震慑。</p>",
+          "effects": {
+            "WueXxbQ1tj67cqGA": {
+              "name": "恶魔毅力"
+            }
+          }
+        },
+        "f2AiiTkzZVkMFQDa": {
+          "name": "嗡鸣飞行",
+          "description": "<p>嗡鸣飞行：腐蝇通常以飞行移动。若被击倒，可选择悬浮于地面上方，而不落地。</p>"
+        },
+        "pNk5idfseTtEvZCG": {
+          "description": "<p>混沌诸神的军队与信徒。</p>"
+        },
+        "tR2DKlqteBzvbMfM": {
+          "description": "<p>这些原生于非物质界的扭曲生物被称为恶魔，据说由亚空间能量构成。</p>"
+        }
+      }
+    },
+    "s2VkJ2gM0yWBnpDN": {
+      "name": "蛆虫王",
+      "description": "<p>蠕虫王是个影响力异乎寻常的欧格林，即将变成混沌勇士，或是混沌魔物。他拥有诸多纳垢赐福：超自然的抗性、腐化武器，以及寄居在消化道残余内的无数恶魔寄生虫。它们冲破肚皮，化成一团狂舞的鞭索，常将不慎者拖入其中吞噬，让宿主恢复活力。纳垢赐福如此明显，许多邪教徒与腐化卫兵都选择追随他。</p>",
+      "items": {
+        "F214RD5MxdhH7C7s": {
+          "description": "<p>犯罪、亵渎或背叛帝皇之光者，皆被称为异端。</p>"
+        },
+        "FjJXm3vEHKPfv3gd": {
+          "name": "怪诞形态",
+          "description": "<p>能看见此威胁的生物均须进行DN 4恐惧检定。</p>",
+          "effects": {
+            "qS2Vz6IUn6vxoKMC": {
+              "name": "恐惧"
+            }
+          }
+        },
+        "Kz5ih5BhHcOHX1WT": {
+          "name": "恶心韧性",
+          "description": "<p>此威胁可对致命伤投掷毅力骰，且无需花费毁灭点。</p>"
+        },
+        "O7Z74vgHK57gJQCm": {
+          "name": "护甲"
+        },
+        "SNQdo6YSnm0qvuXm": {
+          "name": "蛆虫拥抱",
+          "description": "<p>蠕虫王的蠕虫与目标进行力量对抗检定。若成功，目标陷入束缚，并在挣脱前受到 12 + 1 ED 伤害。若这使目标降至 0 承伤，便会尖叫着被拖入蠕虫王腹中消化，为蠕虫王恢复等同目标坚韧的承伤值。挣脱需要目标或一名以上盟友进行力量对抗检定。</p>",
+          "effects": {
+            "zdq1wSiuuLgCJJWy": {
+              "name": "束缚"
+            }
+          }
+        },
+        "Tdi6R8AX1NKZZZIB": {
+          "description": "<p>人类中某些变异支系，例如高大壮硕、忠诚无比的欧格林，因其用途获准在帝国部分地方享有公民身份。这些变种人被称为亚人。</p>"
+        },
+        "XDs1z0v2szkohzgv": {
+          "name": "染疫撕裂枪",
+          "effects": {
+            "v9MchtJqZqRYNB4R": {
+              "name": "中毒 6"
+            }
+          }
+        },
+        "XeYfz2ifAtytfVyD": {
+          "name": "冠军",
+          "description": "<p>冠军：此威胁可使用毁灭动作，并拥有2点个人毁灭点。</p>"
+        },
+        "bDWSaYBulINaEBel": {
+          "name": "孽生同族",
+          "description": "<p>孽生眷族：花费 2 点毁灭点。蠕虫王咆哮，令混沌魔物群更加凶暴。每只魔物立即进行一次移动和战斗动作，即使本回合已行动过。</p>"
+        },
+        "rdsv98NGC2u3XHY6": {
+          "description": "<p>混沌诸神的军队与信徒。</p>"
+        },
+        "sEHVoEp43rVsEOyJ": {
+          "name": "腐朽瘴气",
+          "description": "<p>此威胁受到1点承伤时，掷[[/r 1d6]]。若掷出标识，受亚空间污染的毒气和污液从伤口喷出，按下列数据命中范围内所有人：</p><p>腐朽瘴气：3＋4 ED／AP −4／爆炸（7）、施加（中毒4）。</p>",
+          "effects": {
+            "FojuywvZVMLjd8BW": {
+              "name": "中毒 4"
+            }
+          }
+        }
+      }
+    },
+    "xx0SgtOv1VKiIrle": {
+      "name": "机械氏族帮众",
+      "description": "<p>“机械氏族”曾是英雄：他们从机械修会手中夺取E07，建立悬吊镇。如今，他们不过是受人鄙视的恶霸，控制着维系镇子生存的升降机电力耦合器——名副其实地把持着“电”与“权”。</p><p>连这个自取却误解了的名字都说明，这些寄生虫对所掌控的科技只有粗浅认识。需要与特提恩当局联系时——这种情况本就少见——他们会冒充真正的机械修会学者；但那表演只是对真正修会的拙劣嘲弄。为了装得像，他们甚至把随手捡来的机器零件粘在皮肤上。任何真正的机械修会技术神甫，都会把这种结果视作亵渎。</p>",
+      "items": {
+        "0QE7XLZltugazVmW": {
+          "name": "四人小队",
+          "description": "<p>在四人或以上的集群中，一名帮众可把霰弹枪换成以下任意武器：</p><p>• @UUID[Compendium.wng-core.items.Item.wvKlEz0X8UaHue04]{电弧步枪}：14＋1 ED／AP −1／射程12－24－36／</p><p>射速2／电弧（2）、速射（1）</p><p>• @UUID[Compendium.wng-core.items.Item.8hgpDL5UDf6CfDgJ]{电流步枪}：10＋1 ED／射程15－30－45／</p><p>射速2／速射（1）、撕裂（1）</p><p>• @UUID[Compendium.wng-core.items.Item.zKX9sRpwZgA7VWHG]{镭素卡宾枪}：7＋1 ED／射程9－18－27／</p><p>射速3／突击、辐射（2）</p>"
+        },
+        "0qxqwthZg94Vb9oI": {
+          "description": "<p>帝国社会的底层渣滓，行事游离于其他派系之外，而且往往也在法律之外。</p>"
+        },
+        "O3rIzfftlRDECC8Y": {
+          "name": "追随者",
+          "description": "<p>追随者：若10米内有友方精英或敌手，集群的决心+1。</p>"
+        },
+        "b9npS0y4Rb7B1zIm": {
+          "name": "窃来的义体",
+          "description": "<p>此威胁拥有下列一项义体：</p><p></p><p>• @UUID[Compendium.wng-core.items.Item.sEZkmLW7A5DyWqEY]{义眼}（瞄准标线）：远程攻击检定获得＋1奖励骰。</p><p>• @UUID[Compendium.wng-core.items.Item.U768rngg15fmZYNA]{义腿}：＋2速度，任意跳跃距离增加2米。</p><p>• @UUID[Compendium.wng-core.items.Item.tvECN1cFLZoS6z8O]{内脏改造}：＋1坚韧（＋1基础抗性、＋1承伤）。</p><p>• @UUID[Compendium.wng-core.items.Item.UEhKDQO8DRg9XvTz]{肌腱框架}：＋1力量（近战武器伤害＋1）。</p>"
+        },
+        "bhOY7DOZp28QK3XA": {
+          "name": "护甲"
+        },
+        "dvOzNbfhSZCvevLq": {
+          "name": "霰弹枪",
+          "description": "<p>霰弹枪比其他实弹武器还要原始，但在短距离内能提供可观、可靠的制止力。</p>"
+        },
+        "t6P9ph0rit0gJU8e": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷4d6。</p>"
+        },
+        "vc52C2jrtNfvXSFW": {
+          "name": "废料义体",
+          "description": "<p>废料义体：每当此威胁掷出怒火异变时，其一种义体便会故障。他陷入@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{妨碍}状态，无法有效使用受影响的身体部位，直到通过<strong>DN 3科技（智力）检定将其修好</strong>。</p>"
+        },
+        "y0mDcwjsRHuC8D0Q": {
+          "name": "工业钝器",
+          "description": "<p>这些武器由采矿、冶炼、建筑等重工业工具改装而来。它们原本用来扭转、掰断、钳住或切割塑钢，用来对付血肉和骨骼同样有效。</p>"
+        }
+      }
+    },
+    "zDRivNvUR68HK1R4": {
+      "name": "玛苟斯X14",
+      "description": "<p>玛苟斯X14是机械氏族自鸣得意而狡猾的首领。他被移植到皮肤上的无数强化部件压弯了腰——其中居然真有少数能运作。他会任性地报复任何嘲笑或质疑其地位的人。他的称号源于机械修会头衔“贤者（Magos）”的讹传：几世纪前，帮众在嘈杂通讯中听错了词。帮派拒绝改变，从没人质疑过这个用法；这一点倒是完美模仿了机械修会。自氏族占据修会哨站以来，每一任首领都叫“玛苟斯”，编号从X1一路到了X14。</p><p>玛苟斯只关心能抬高身份的东西，而这通常就是科技。只要能按自己的有限理解，把机械修会模仿得更像，他便更高兴。如果任何弃子与真正的机械神教有关，或愿在“第5章：@UUID[Compendium.wng-darktide.journals.JournalEntry.7GlGkk8jXvMyCLk5.JournalEntryPage.aGyg9ubmhJDYKOop]{后援}”中为他从锻造之父号偷来一些神圣科技，便可能借此接近他。</p>",
+      "items": {
+        "26Ru94t1yapzkX92": {
+          "name": "毅力",
+          "description": "<p>花费1点毁灭，掷7d6。</p>"
+        },
+        "2M8eD2gf32IN5DWe": {
+          "name": "欧姆弥赛亚之斧"
+        },
+        "4pZ8Kj9ioreqkPGc": {
+          "name": "电弧手枪",
+          "description": "<p>护教军游骑兵青睐的微型电弧武器，能在近距离释放猛烈的集中能量。</p>"
+        },
+        "6w40uKhmrFkBfnL7": {
+          "name": "折射力场"
+        },
+        "8C3yEmPpiphYlhhk": {
+          "name": "鸟卜仪",
+          "description": "<p>鸟卜仪：作为战斗动作，玛苟斯可探测50米内的能量辐射、运动及其他生命迹象。</p><p>效果：用一个战斗动作启动，探测50米内的能量辐射、动作和其他生命迹象。</p>"
+        },
+        "HlHAzQzvJpukQcJO": {
+          "name": "鸟卜仪",
+          "description": "<p>鸟卜仪：作为战斗动作，玛苟斯可探测50米内的能量辐射、运动及其他生命迹象。</p>"
+        },
+        "T4FkjmBqA40hWLf5": {
+          "description": "<p>帝国社会的底层渣滓，行事游离于其他派系之外，而且往往也在法律之外。</p>"
+        },
+        "WlO9ddKRI8ixWLaU": {
+          "name": "以愚钝为武器",
+          "description": "<p>花费1点毁灭。玛苟斯在他那套高度改装的护甲上按几个按钮，随机触发下列一项效果：</p><p>• 反重力场：玛苟斯获得12点飞行速度，持续至其下一行动轮结束。</p><p>• <strong>折射力场</strong>：玛苟斯的抗性提高3，持续至其下一行动轮结束。</p><p>• 电力发生器：5米内所有生物受到12＋2 ED伤害（剧痛），且须进行DN 5坚韧检定。失败则被束缚1回合，异变时还会倒地。</p>",
+          "effects": {
+            "vJv8ujQhJK68OvBM": {
+              "name": "束缚"
+            }
+          }
+        },
+        "bBdedKHR7KSfNNxl": {
+          "name": "磁力靴",
+          "description": "<p>磁力靴：玛苟斯可在任何金属表面行走，但若该表面与重力平面的夹角大于45度，他的速度降低3。</p><p>效果：可用一个简单动作启动，将穿戴者的双脚牢固吸附于任何金属表面。除非穿戴者自愿，否则无法将其双脚移离该表面。启动后穿戴者仍可在金属表面行走和移动，但速度降低3。</p>",
+          "effects": {
+            "4aPYUxsPIjTF1EB9": {
+              "name": "磁力靴"
+            }
+          }
+        },
+        "ditabApTugVExpqf": {
+          "name": "护甲"
+        },
+        "u8bmTnKrrT8AJXP4": {
+          "name": "冠军",
+          "description": "<p>冠军：此威胁可使用毁灭动作，并拥有2点个人毁灭点。</p>"
+        }
+      }
+    }
+  }
+}

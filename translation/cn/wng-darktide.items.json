@@ -1,0 +1,656 @@
+{
+  "label": "物品（暗潮：夺回）",
+  "folders": {
+    "Veteran": "老兵",
+    "Weapons": "武器",
+    "Psyker": "灵能者",
+    "Arbites": "法务部",
+    "Wargear": "战具",
+    "Zealot": "狂信徒",
+    "Armour": "护甲",
+    "Ogryn": "欧格林",
+    "Importer": "导入器",
+    "Class Specific Items": "职业专属物品"
+  },
+  "mapping": {
+    "description": "system.description",
+    "effects": {
+      "path": "effects",
+      "converter": "document",
+      "documentType": "ActiveEffect",
+      "cardinality": "many",
+      "fallbackPolicy": "source-first"
+    }
+  },
+  "entries": {
+    "10nixnpA1OdkMAhD": {
+      "name": "冷酷高效",
+      "description": "<p>每场战斗一次，你和盟友各可进行一次齐射攻击，无需装填。</p>"
+    },
+    "18Uj4SIKJXk12iNC": {
+      "name": "处刑者姿态",
+      "description": "<p>每场战斗一次，你可穿过掩护射击且无需承受负面修正。若目标是精英或敌手，该攻击获得等同于你等级的额外伤害骰。</p>"
+    },
+    "2JPqs2ruCZR1yBn5": {
+      "name": "赐福",
+      "description": "<p>你及6米内的盟友获得等同于你等级的防御加值。</p>",
+      "effects": {
+        "Fakcwncv4WQoxk5g": {
+          "name": "赐福（光环）"
+        },
+        "M6Z1VD5yCsxscGyv": {
+          "name": "赐福"
+        }
+      }
+    },
+    "2PMrlio9MyBoHF7y": {
+      "name": "防暴盾"
+    },
+    "2slJt488K9ckT1MI": {
+      "name": "哀星号囚犯",
+      "effects": {
+        "Ycng9v17aCjeFwHv": {
+          "name": "哀星号囚犯"
+        }
+      }
+    },
+    "3Ng99tv7frnL20gn": {
+      "name": "战斗斧"
+    },
+    "4Pi934g1IThLBFjB": {
+      "name": "地狱打击导弹"
+    },
+    "5CuR3JXBceDvVlnE": {
+      "name": "信仰之刃",
+      "description": "<p>若用投出的飞刀击杀精英或敌手，补回一把飞刀。</p>"
+    },
+    "5LlXccPZt5gahNtd": {
+      "name": "碎骨光环",
+      "description": "<p>你及欧格林6米内的盟友每次近战攻击可重掷一次失败骰，数量至多等同于欧格林的等级。</p>",
+      "effects": {
+        "QI33yZqHhYRFyDRJ": {
+          "name": "碎骨光环"
+        },
+        "thS5HP2xz0JWtnKV": {
+          "name": "碎骨光环"
+        }
+      }
+    },
+    "5Sm1PWFJNd9HuZ4k": {
+      "name": "势不可挡",
+      "description": "<p>欧格林以整轮动作进行冲锋时，可用多重攻击额外攻击至多等同于其等级数量的目标。</p>"
+    },
+    "5r6HsZIWBcp6FhCu": {
+      "name": "抵近弹幕",
+      "description": "<p>每场战斗一次，欧格林可使用一次齐射选项进行攻击，且不消耗弹药。</p>"
+    },
+    "7TrafubZ0WAd00cd": {
+      "name": "闪电链",
+      "description": "<p>你召来一场亚空间能量驱动的生物电风暴，电流鞭笞敌人，令其肌肉因痉挛而锁死。检定成功时，目标受到10点伤害并陷入束缚。目标每个行动轮开始时，都因神经系统的抽搐而额外受到1点震慑。</p><p>若目标属于集群，按@UUID[Compendium.wng-core.journals.JournalEntry.FRVB27sYfpzaKBk4.JournalEntryPage.N0iQouu2dfYbDOx4#mob-damage]{集群伤害}规则结算，且整个集群陷入束缚。</p><p>目标可花费一个整轮动作进行DN 3坚韧检定。成功则解除自身所受的效果。</p><p></p>",
+      "effects": {
+        "7uko0tV2ZfAEsTw1": {
+          "name": "束缚"
+        },
+        "NEOC7CxvcrhT13RB": {
+          "name": "震慑伤害"
+        }
+      }
+    },
+    "7dIDlYEMD6rnQ9Xk": {
+      "name": "宣泄尖啸",
+      "description": "<p>你以刺耳的灵能尖啸释放一阵狂乱的亚空间波动。锥形范围内所有活物必须进行DN 5意志检定。失败时，目标受到1[[/r d3]]点震慑并陷入蹒跚，持续到其下一行动轮结束。成功时仅受到1点震慑。</p>",
+      "effects": {
+        "n4dvCk8QhlrMIy8e": {
+          "name": "宣泄尖啸"
+        }
+      }
+    },
+    "9uuyWOcdsv5ZUP80": {
+      "name": "脑爆",
+      "description": "<p>你用凝聚的亚空间能量攻击目标的大脑。目标必须进行意志对抗检定。失败时，目标无视护甲直接受到[[/r 1d6]]点致命伤。</p>"
+    },
+    "AQWYPmaZ1OXaPYQ5": {
+      "name": "撕裂枪",
+      "description": "<p>撕裂枪专为欧格林打造，大、结实、简单，既是枪，也是趁手的棍棒。设计者考虑到欧格林不善瞄准，特制了挤压握把即可连发的扳机，并给每一把枪装上连发限制器，免得兴奋的欧格林一握就打光整匣弹药。</p>"
+    },
+    "AUlABIItcQ02qCpv": {
+      "name": "法务部"
+    },
+    "BB3EQipKfx080sU1": {
+      "name": "牛格林战槌",
+      "description": "<p>牛格林战槌是一块做成粗糙棍棒形状的巨型金属板，装有适合欧格林抓握的粗柄。它几乎和普通人一样高，实战中凭借的是惊人的尺寸和重量。</p>"
+    },
+    "BDzLBa2IwEZY508M": {
+      "name": "野蛮释放",
+      "description": "<p>机械獒犬对精英和敌手攻击时，获得等同于你等级的额外伤害骰。</p>",
+      "effects": {
+        "2FTIsTS1B8a9yANz": {
+          "name": "野蛮释放"
+        },
+        "DETTmXdHQ40jMBxn": {
+          "name": "野蛮释放"
+        }
+      }
+    },
+    "CVrNSh5mMRLlWbMX": {
+      "name": "突破防线",
+      "description": "<p>以一个简单动作花费1点荣耀。本行动轮你所有攻击获得等同于双倍等级的奖励骰和额外伤害骰。被击中的敌人陷入蹒跚，持续到其下一行动轮。</p>",
+      "effects": {
+        "FR57798VcZNyOUtf": {
+          "name": "蹒跚"
+        },
+        "z3miMqYwn4lxrW47": {
+          "name": "突破防线"
+        }
+      }
+    },
+    "E27AuKNWR0UOriWv": {
+      "name": "焚燃手雷",
+      "effects": {
+        "jRmRPStDzKZ7Ji5F": {
+          "name": "着火"
+        }
+      }
+    },
+    "ElxCzni0l4wHEwXi": {
+      "name": "渗透",
+      "description": "<p>每场战斗一次，你在掩护或黑暗中可重掷潜行分数。若成功消失，恢复[[/r 1d3]]点震慑，且在作出该次潜行掷骰的行动轮内，速度增加双倍等级。</p>",
+      "effects": {
+        "RPze2nykhNTm9eJA": {
+          "name": "渗透"
+        }
+      }
+    },
+    "FzzCLmyz1Kk4GDxh": {
+      "description": "<p>每当你进入封闭区域，必须进行一次<em>恐惧</em>检定，默认DN 2。此外，只要你在封闭空间掷出异变，GM即可花费1点毁灭，迫使你重做该检定。</p>",
+      "name": "幽闭恐惧"
+    },
+    "IsCOXQmSvkrNbUpX": {
+      "name": "法务部手雷"
+    },
+    "JUyF98uTnFMhmAuo": {
+      "name": "镇压盾"
+    },
+    "JnRDu4L7IqeeLZ0Z": {
+      "name": "板盾",
+      "description": "<p>这块厚重的强化塑钢板需要欧格林的力气才能抬起。牛格林用它们拼成难以逾越的盾墙。盾底的尖刺可扎入地面，两侧有卡槽，可以让盾牌连在一起。正面留着观察窗，多数欧格林可没法一边挡住视线一边协调地前进。</p>"
+    },
+    "KBlxxNr2FADXRCni": {
+      "name": "欧格林",
+      "effects": {
+        "1n1aZUBtrQ5bd3yJ": {
+          "name": "决心"
+        },
+        "FFFbCFu8YnhHQB7C": {
+          "name": "承伤上限"
+        },
+        "LH76aux8hXUgk9Op": {
+          "name": "影响力"
+        },
+        "ML2dlsNU58K1YeYu": {
+          "name": "毅力"
+        },
+        "Mdd1UsZ8joqePFDK": {
+          "name": "财富"
+        },
+        "WABaLXsuqRB7OLbd": {
+          "name": "震慑上限"
+        },
+        "xqkY6B51O9XoG4ol": {
+          "name": "信念"
+        }
+      }
+    },
+    "KaQRXitE5PJDC8QM": {
+      "name": "烟雾手雷",
+      "effects": {
+        "vPBYP2OvSd5tODjK": {
+          "name": "妨碍 [2]"
+        }
+      }
+    },
+    "KdP9YjopjhxUkl64": {
+      "name": "淘汰懦夫",
+      "description": "<p>你和盟友每次远程攻击检定可重掷一次失败骰，数量至多等同于你的等级。</p>",
+      "effects": {
+        "0VYmFldaNitXmovB": {
+          "name": "淘汰懦夫"
+        }
+      }
+    },
+    "L4aq05CfnsSFie2j": {
+      "name": "破片炸弹",
+      "description": "<p>破片炸弹是为欧格林大手和简单头脑设计的放大版破片手雷。它的破片爆炸范围更大、更加致命。每颗炸弹都配有压板，以防欧格林拔掉插销后忘了扔。</p>"
+    },
+    "N7cAx8gqGynGjZQj": {
+      "name": "近身击杀",
+      "description": "<p>你与半径15米内的盟友获得等同于你等级的速度加值。</p>",
+      "effects": {
+        "PoBxomPgeOhfRMII": {
+          "name": "近身击杀"
+        },
+        "vj0OtWqgFSugGz9s": {
+          "name": "近身击杀（光环）"
+        }
+      }
+    },
+    "NRHMdy5drlJDwRCq": {
+      "name": "质朴忠诚",
+      "description": "<p>拥有“<a class=\"keyword\">帝国</a>”关键词的盟友以欧格林为目标进行领导力检定时，获得等同于该欧格林等级的奖励骰。</p>"
+    },
+    "O9Q8u48WQVZtITwI": {
+      "name": "欧格林",
+      "effects": {
+        "BHF1Df0uFYuCuhgZ": {
+          "name": "亚人社交惩罚"
+        }
+      }
+    },
+    "OEcTpDBOPfoi2DSE": {
+      "name": "遥控引爆",
+      "description": "<p>以一个简单动作引爆一场以机械獒犬为中心的电能爆炸。每场战斗一次。</p><p>爆炸（4），造成[[/r 1d3]]点震慑并使目标陷入蹒跚，直到其下一行动轮结束。</p>",
+      "effects": {
+        "tp4BWqud5SbU4l29": {
+          "name": "蹒跚"
+        }
+      }
+    },
+    "OPTflpDIhIGYucSc": {
+      "name": "圣物之刃",
+      "description": "<p>圣物之刃是巨大的双手动力剑，既是战团武器库的一部分，也是战团历史的一部分。传说最古老、事迹最多的剑可追溯至帝国建立之初。较新的例子也十分古老，例如吉利德之爪曾在利爪之门战役中用于解放吉利德主星。这些剑稀有的原因各异。有些采用机械修会早已失传的技术，无法复制，有些则藏有无价圣物。它们并非挂在格里戈里城堡墙上的装饰，先锋老兵、终结者和其他战团高阶成员都会在实战中使用它们。</p><p>这些剑平衡得近乎完美，保养得无可挑剔，是军械工艺的杰作。多数剑已刻满战史，再无余地，技术军士便为每把剑保存厚重典籍，记录其见证的胜利与战斗。获准持剑的人会定期研读这些典籍，默想其历史。</p>"
+    },
+    "PD12n1Ac1nvjwLTD": {
+      "name": "欧格林战士"
+    },
+    "PTvFDOOi0ATnEkA9": {
+      "name": "独行者",
+      "description": "<p>半径10米内没有盟友时，你进行毅力掷骰可获得等同于等级的奖励骰。陷入濒死后的首个回合，你仍可正常使用战斗动作。</p>"
+    },
+    "PesgwwlPl7kBJZuJ": {
+      "name": "工兵铲"
+    },
+    "PfjTUW3EXm2EBgHO": {
+      "name": "哀星号",
+      "description": "<p>哀星号是艘古老而尊贵的虚空舰，归布拉姆斯家族所有的历史久到无人记得始于何时。它的原始编号和建造用途均已失传，如今高悬在亚托玛近地轨道，威严逼人。</p><p>现任舰长埃莫拉·布拉姆斯以铁腕统领舰员，只听命于神秘且鲜少露面的审判官格伦迪尔。她有时甚至会征调突击小队，为自己的目的效力。</p><p>哀星号是特提恩审判庭行动的实际基地。杜凯恩政委与佐林执法官各自率部抵达后，更是如此。还好这艘船够大。</p>",
+      "effects": {
+        "1yHEzWtI2m8S7IB9": {
+          "name": "矿难"
+        },
+        "C8bZ24Z13ElBYSqA": {
+          "name": "奇异遗物"
+        },
+        "HxSFc9m71TrOWfGX": {
+          "name": "疫病"
+        },
+        "Ike89WXXIMrujyuK": {
+          "name": "决斗"
+        },
+        "KERxdA8L5RCguGmB": {
+          "name": "遭遇异端"
+        },
+        "N5DflQ8C0qELlKk4": {
+          "name": "精锐编队"
+        },
+        "QV5lnxeuvDPW2NFZ": {
+          "name": "变种人事件"
+        },
+        "R4izjbTmOt2itGym": {
+          "name": "接触教派"
+        },
+        "ReTZMmxVAaVhYLl9": {
+          "name": "低语"
+        },
+        "StalFPgENS6ez8ia": {
+          "name": "遭到追捕"
+        },
+        "UfwqZA2vPiI9s0bH": {
+          "name": "军士解救"
+        },
+        "VznrYGby4OKLJO3E": {
+          "name": "被俘"
+        },
+        "YRBVvgsEn2nGEfyn": {
+          "name": "黑船"
+        },
+        "ZuqPsgMQdw3zb9cf": {
+          "name": "乌尔克站大屠杀"
+        },
+        "iJKch4gTlv3yqVSB": {
+          "name": "灵能觉醒"
+        },
+        "icFeIunoYQmeZamF": {
+          "name": "入伍"
+        },
+        "kryPMONFV6byxuAl": {
+          "name": "战地晋升"
+        },
+        "mv9svrjSn2caL0aD": {
+          "name": "被指为巫师"
+        },
+        "nnglPNg1YUGCT9tm": {
+          "name": "亚空间风暴"
+        },
+        "o8CEXG3BAVOgXT6C": {
+          "name": "一时疯狂"
+        },
+        "rYlkX999syQNho4W": {
+          "name": "因英勇获勋"
+        },
+        "yEbo5b5uswFRjmcu": {
+          "name": "受困"
+        }
+      }
+    },
+    "QI8yQVzrpN7OUZxy": {
+      "name": "伏特震击地雷",
+      "effects": {
+        "6WSN5pQuLQHfjsrv": {
+          "name": "蹒跚"
+        },
+        "f0nZlT5ofGijJEvy": {
+          "name": "易伤 [2]"
+        }
+      }
+    },
+    "QM62g0LIGfPNjECD": {
+      "name": "火力小组",
+      "description": "<p>你和半径5米内盟友的远程攻击始终视为已瞄准，即便本行动轮移动过。</p>",
+      "effects": {
+        "I26A72oMwgGOlDfc": {
+          "name": "火力小组"
+        },
+        "nvrxxs6KyI5Cxuol": {
+          "name": "火力小组（光环）"
+        }
+      }
+    },
+    "QkOxs40FRQlgvH6Y": {
+      "name": "友爱大石头"
+    },
+    "SENF8L4rNvw5Iaft": {
+      "name": "先知威仪",
+      "description": "<p>每场战斗一次，你和盟友可把一个动作加快一级。整轮动作变为战斗动作，战斗动作变为简单动作，简单动作变为自由动作。</p>"
+    },
+    "SSukntTNDZTwBixD": {
+      "name": "动力战槌",
+      "description": "<p>这种简易战槌由动力场强化，用途广泛。由于动力场只覆盖武器的一小部分，可以调节强度，重击可打击动力甲，轻击也可在不致命的情况下敲打人类的头骨作为警告。</p>"
+    },
+    "SWwXK3oMZp7FoREp": {
+      "name": "欧格林镐"
+    },
+    "SpTsvbt5mKMJMsUc": {
+      "name": "看门犬",
+      "description": "<p>机械獒犬在你3米内时，你进行威吓检定（含互动攻击）获得等同于双倍等级的奖励骰，且你不会遭到伏击。</p><p></p>",
+      "effects": {
+        "6o4Lc6cznWovFV8y": {
+          "name": "看门犬"
+        }
+      }
+    },
+    "UNFQQkmdGGx0Avib": {
+      "name": "指挥之声",
+      "description": "<p>以一个简单动作进行一次对抗威吓互动检定。成功时，威胁陷入易伤。每剩余一枚标识，你恢复1点震慑。</p>",
+      "effects": {
+        "NiPkQmL4ZKPvwNmt": {
+          "name": "易伤 [1]"
+        }
+      }
+    },
+    "UdgjAE5raVGg1z3W": {
+      "name": "宣谕天鹰",
+      "description": "<p>以一个简单动作花费1点荣耀启动。接下来的2个战斗回合内，你和8米内盟友免疫压制、蹒跚和恐惧，远程攻击获得等同于你等级的奖励骰。每场战斗只能启动一次。</p>",
+      "effects": {
+        "BP2DqCwabxjZS573": {
+          "name": "宣谕天鹰"
+        }
+      }
+    },
+    "VTWwniRlo51WW58F": {
+      "name": "火力全开",
+      "description": "<p>你的战斗方式简单直接，而且极其费弹药。</p>\n<p>持远程武器冲锋时，可用自由动作狂乱射击。此举视为一种齐射选项，使你的近战攻击检定获得等同于该武器射速值的奖励骰。</p>"
+    },
+    "VlTglFmvEm1LsIYO": {
+      "name": "蛮力雪崩",
+      "description": "<p>冲锋时，你的近战攻击检定获得等同于等级的额外奖励骰。</p>",
+      "effects": {
+        "xC3AOcHT3LbJSe0g": {
+          "name": "蛮力雪崩"
+        }
+      }
+    },
+    "WKjeLzZ3mydxWNpg": {
+      "name": "力场巨剑"
+    },
+    "Wj6ZGeouKIXjyly4": {
+      "name": "撕裂者破片手雷",
+      "effects": {
+        "b6uTOAR43XO3zsRo": {
+          "name": "流血"
+        }
+      }
+    },
+    "WlzFAT4cyMiGxKSr": {
+      "name": "震撼风暴手雷",
+      "effects": {
+        "6hL8QeKLPbIwHoUu": {
+          "name": "易伤 [2]"
+        },
+        "vbgOjKtLJU5hTZrR": {
+          "name": "目盲"
+        }
+      }
+    },
+    "aU13RchA0o1haEdO": {
+      "name": "惩戒者姿态",
+      "description": "<p>以一个简单动作花费1点荣耀启动。你在1个回合内获得等同于等级的速度加值，并获得全力防御的效果，无须承受其移动或动作惩罚。启动时进行毅力掷骰，照常抵消承伤并获得震慑。</p>",
+      "effects": {
+        "ISIBRDTo8WS3Prfr": {
+          "name": "惩戒者姿态"
+        }
+      }
+    },
+    "az6vUHrb0SEGX0GM": {
+      "name": "克拉克手雷",
+      "description": "<p>克拉克手雷与破片手雷类似，但其聚能装药外壳内装有更多炸药。这种手雷用于破坏工事和车辆，通常附在目标上，通过定时器或遥控引爆。也曾有陷入绝境的士兵用更传统的方式将它投出去。</p>",
+      "effects": {
+        "FToVr1VAEm8lIX1h": {
+          "name": "克拉克手雷"
+        }
+      }
+    },
+    "bTD8YeI0et3U8c1G": {
+      "name": "微型手雷"
+    },
+    "cS8OXiVk2qCdEkIB": {
+      "name": "投弹！"
+    },
+    "fKbq3ie0G3zWRwmv": {
+      "name": "隐匿力场",
+      "description": "<p>每场战斗一次，你在掩护或黑暗中可重掷潜行分数。若成功消失，在作出该次掷骰的行动轮内速度增加双倍等级。下一次攻击视为突袭并获得等同于等级的额外伤害骰。掷3颗怒火骰，任一颗为6即可造成重击，三颗均为1才会出现异变。</p>",
+      "effects": {
+        "zX2WZV9lzEOGuJew": {
+          "name": "信徒之怒"
+        }
+      }
+    },
+    "gbrQEpqzWHPrvaFW": {
+      "name": "欧格林棍棒"
+    },
+    "gvto6caIWSCsfiYQ": {
+      "name": "掷弹护手",
+      "description": "<p>这种欧格林尺寸的榴弹发射器结构异常稳固，可当巨型棍棒使用，无须担心意外引爆。其击发机构与撕裂枪同样简单，牛格林可躲在难以攻破的板盾墙后，将大量炸药倾泻到敌人身上。</p>"
+    },
+    "hcJSI39mRT62J7NV": {
+      "name": "纯洁信标",
+      "description": "<p>你和10米内盟友所作的腐化检定，其DN降低等同于你等级的数值。</p>",
+      "effects": {
+        "BWuwehdcvHvtFoRL": {
+          "name": "纯洁信标（光环）"
+        },
+        "UJhaVDuPiwcwT9xB": {
+          "name": "纯洁信标"
+        }
+      }
+    },
+    "hnC0q4XAVs56OBXN": {
+      "name": "靠紧！",
+      "description": "<p>你和欧格林6米内的盟友进行毅力掷骰时，获得等同于欧格林等级的额外骰。</p>",
+      "effects": {
+        "e5I3kuFBx7lDjmR6": {
+          "name": "靠紧！"
+        },
+        "vw2hd5wEYosgj29o": {
+          "name": "靠紧！（光环）"
+        }
+      }
+    },
+    "i5Brg92oyBs1LNuD": {
+      "name": "欧格林发射器"
+    },
+    "iYH2sFjNrrIwHXs0": {
+      "name": "小队一员",
+      "description": "<p>你可用一个反应花费1点荣耀，让机械獒犬拦截针对你或一名盟友的攻击。受攻击者须在机械獒犬8米内。</p><p>须在攻击掷骰之后、结算伤害之前作出此决定。</p><p>机械獒犬若因此受到伤害，总伤害减少等同于你等级的数值。</p>",
+      "effects": {
+        "LSHCUM5Uo9pkHHpw": {
+          "name": "小队一员"
+        }
+      }
+    },
+    "jZ9wyJJcMWoRZR6n": {
+      "name": "生存专家",
+      "description": "<p>你或半径10米内的盟友击杀一名精英或敌手后，击杀者可进行一次无需装填的齐射攻击。每名玩家最多保有一次。</p>",
+      "effects": {
+        "oJF9XjoHwGyjfMz8": {
+          "name": "生存专家"
+        }
+      }
+    },
+    "llVvMai7a8PrGV5u": {
+      "name": "狂热",
+      "description": "<p>你和6米内的盟友用近战武器攻击时，获得等同于你等级的额外伤害骰。</p>",
+      "effects": {
+        "8mtxWiquG1Jobe7O": {
+          "name": "狂热"
+        },
+        "UF1ZVhlzoMMPB0Dc": {
+          "name": "狂热（光环）"
+        }
+      }
+    },
+    "mHX5Y6D2Ex8CwTr0": {
+      "name": "先见",
+      "description": "<p>你和半径4米内的盟友可重掷战斗检定触发的重击结果表。</p>",
+      "effects": {
+        "OdRGtWRUC4gqL95l": {
+          "name": "先见"
+        },
+        "UgHL3sq6ATKbKIyw": {
+          "name": "先见（光环）"
+        }
+      }
+    },
+    "mS8pB4yYIk8MQtTD": {
+      "name": "欧格林短铳"
+    },
+    "nGXkLKHy11G1QynW": {
+      "name": "忠诚守护者",
+      "description": "<p>欧格林的威吓互动攻击获得等同于等级的加值。</p>",
+      "effects": {
+        "tep02e4hSZuVKN7X": {
+          "name": "忠诚守护者"
+        }
+      }
+    },
+    "p28SuI2dWInIhj5m": {
+      "name": "信徒之怒",
+      "description": "<p>你在战斗的首个行动轮可用整轮动作冲锋，移动距离最多为双倍速度。攻击掷3颗怒火骰，任一颗为6即可造成重击，三颗均为1才会出现异变。这次冲锋攻击获得4颗额外伤害骰。</p>",
+      "effects": {
+        "yyEHiRHKsTLzJlkp": {
+          "name": "信徒之怒"
+        }
+      }
+    },
+    "r5C1vvMllQJYhJm4": {
+      "name": "欧格林工兵铲"
+    },
+    "rVppj5tk9fUevzhk": {
+      "name": "坚毅合唱",
+      "description": "<p>狂信徒可用一个战斗动作使半径10米内每名盟友恢复[[/r 2d6]]点震慑，溢出的恢复量改为治疗承伤。每次重整或休整之间可用一次，且须有帝皇之敌在场。</p>",
+      "effects": {
+        "lcoDMjk1SV1IS9oG": {
+          "name": "坚毅合唱"
+        }
+      }
+    },
+    "rbiZKPpUnmiAya1h": {
+      "name": "亚空间视觉",
+      "description": "<p>你向亚空间打开心灵之眼，瞥见种种可能的未来。持续维持此能力时，你获得以下效果：</p><ul><li><p>所有攻击掷骰获得等同于等级的额外伤害骰。维持至第二回合时，提高到双倍等级。</p></li><li><p>扩大重击范围。所有检定多掷1颗怒火骰，两颗均为1才发生异变，任一颗为6即可重击。</p></li><li><p>免疫压制与妨碍，因为预见能力能让你保持专注并持续行动。</p></li></ul><p>不断预见未来会消耗精力。维持此能力期间，每回合开始时你受到[[/r 1d3]]＋1点震慑。</p><p></p>",
+      "effects": {
+        "XcWLgeaTs4WdFXrl": {
+          "name": "卜者凝视"
+        }
+      }
+    },
+    "w0SrC6DFRIW4KiG1": {
+      "name": "动能威压",
+      "description": "<p>你和半径3米内的盟友对精英和敌手攻击时，获得等同于你等级的额外伤害骰。</p>",
+      "effects": {
+        "0SMfVqu768KdNb5M": {
+          "name": "动能威压（光环）"
+        },
+        "TyfWywGTAyUBlotI": {
+          "name": "动能威压"
+        }
+      }
+    },
+    "w5TPbPjY1l5Bth1h": {
+      "name": "镇压异议",
+      "description": "<p>你和半径15米内的盟友攻击处于@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.0HYfCK6dHSaHVJEf]{蹒跚}状态的敌人时，获得等同于你等级的额外伤害骰。</p>",
+      "effects": {
+        "3hZBB34k9JnBwRyu": {
+          "name": "镇压异议"
+        },
+        "S22HzQvzefdIyP15": {
+          "name": "镇压异议（光环）"
+        }
+      }
+    },
+    "xAbYunVBIfbyw00v": {
+      "name": "独狼",
+      "description": "<p>你的毅力和武器技巧检定获得等同于等级的加值，多重攻击的DN降低2，最低为0。</p><p>你不再拥有机械獒犬。</p>",
+      "effects": {
+        "tZYcmXoReIZ7CGN2": {
+          "name": "独狼"
+        }
+      }
+    },
+    "xLYAemmqAzGJGi9E": {
+      "name": "飞袭",
+      "description": "<p>你发出一阵能追踪目标的灵能投射物，撕裂裸露的血肉。以目标的防御为难度进行攻击检定。命中时，造成10＋4 ED伤害。</p><p>若目标没有护甲值，攻击还会施加流血（1）。</p><p></p>",
+      "effects": {
+        "33heU7QAOoHcunWy": {
+          "name": "飞袭"
+        }
+      }
+    },
+    "yKikGu4BAtGRCkIf": {
+      "name": "撕裂枪刺刀",
+      "description": "<p>军务部的人常开玩笑说，欧格林撕裂枪装刺刀，是为了让迟钝的使用者知道枪的哪一头该对着敌人。实际上，这些磨利的大金属片确实让欧格林冲锋更致命。</p>"
+    },
+    "zATuvEnCRg3fEqdC": {
+      "name": "上，拿下他们！",
+      "description": "<p>机械獒犬攻击部队或集群时，获得等同于你双倍等级的额外伤害骰。</p>",
+      "effects": {
+        "2FTIsTS1B8a9yANz": {
+          "name": "上，拿下他们！"
+        },
+        "DETTmXdHQ40jMBxn": {
+          "name": "上，拿下他们！"
+        }
+      }
+    },
+    "zkAmVSUAW6NJHGq1": {
+      "name": "火花杰克插针"
+    }
+  }
+}

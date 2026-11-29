@@ -1,0 +1,20 @@
+{
+  "label": "场景（暗潮：夺回）",
+  "mapping": {
+    "levels": {
+      "path": "levels",
+      "converter": "nameCollection"
+    }
+  },
+  "entries": {
+    "Oci8ECl57RxJOtyF": {
+      "name": "决战！",
+      "drawings": {
+        "I'll be honest, I apologize for this map, nothing about it really makes sense for the adventure, and I can't include an alternative.": "坦白说，这张地图与冒险场景并不贴合，我也无法提供替代地图，敬请见谅。"
+      },
+      "levels": {
+        "Showdown!": "决战！"
+      }
+    }
+  }
+}

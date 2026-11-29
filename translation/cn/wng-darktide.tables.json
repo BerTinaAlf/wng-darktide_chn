@@ -1,0 +1,611 @@
+{
+  "label": "随机表（暗潮：夺回）",
+  "folders": {
+    "Hive Encounters": "巢都遭遇"
+  },
+  "entries": {
+    "6WxKDZ837qbf1IwA": {
+      "name": "帮派地盘收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "武器藏货",
+          "description": "<p>帮派盗窃并制造武器，用于血腥的地盘战争。特工进行<strong>DN 4警觉（智力）检定</strong>，侦查诡雷。失败会引爆一枚@UUID[Compendium.wng-core.items.Item.oDG9YpSKSiSUFLIY]{破片手雷}炸弹；否则，可取得一件价值6及以下的$IMPERIUM$武器。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "监狱",
+          "description": "<p>在残酷冲突中被俘的帮众，会被关起来索取赎金，或卖给行会成员与黑医。进行<strong>DN 6科技（智力）检定撬开锁</strong>，释放[[1d3+3]]名巢都@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}；他们会加入悬吊镇民兵。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "帮派酒吧",
+          "description": "<p>帮众打完一场痛快的架后，回到本地酒吧庆祝或互诉苦水。众人大灌菌酿与烈酒，喝着污水鼠汤。你们可恢复[[1d3]]震慑。为酒吧内每名角色各掷1d6；若出现重复点数，一伙[[3d3+2]]名@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}便会挑起争斗。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "聚落市场",
+          "description": "<p>帮派聚落的集市聚集了来自巢都各地的商人，出售大量奇异饰物与装备。通过<strong>DN 5说服（魅力）检定</strong>，特工可半价取得一件价值4及以下的武器。灵活调用卓越标识可取得价值更高的武器；每调用一枚标识，价值上限增加1。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "崭露头角",
+          "description": "<p>这些帮众想证明自己，随时准备打一场架——什么架都行——也可以被招募到悬吊镇。通过<strong>DN 4领导力（魅力）检定</strong>，特工可招募[[1d6+2]]名帮众。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "黑市",
+          "description": "<p>有些物品过于危险或亵渎，只能在远离当局的地方找到。此地物品的稀有度为普通或少有，价值视为比正常低2。通过<strong>DN 5说服（魅力）检定</strong>，特工可取得一件有效价值6及以下的武器。但黑市交易意味着所得物品可能已被腐化，或存在危险。毁灭点增加1。特工首次决定使用这件武器时，须通过<strong>DN 3腐化检定</strong>。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "巢都地图",
+          "description": "<p>一张蛇栈部分区域的地图，绘在某种变异生物的皮上。可用它绕过任意一项危险。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "迷雾药窟",
+          "description": "<p>强效毒品“迷雾药”在毒枭经营的破败药窟中供人吸食。药效能使使用者对战争的恐怖麻木。吸食者恢复全部震慑，但必须通过<strong>DN 2腐化检定</strong>。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "通讯站",
+          "description": "<p>帮派必须协调巢都大范围内的行动；通讯站提供设备，让帮派首领与氏族领主联系。通过<strong>DN 5科技（智力）检定</strong>，特工可取回一具@UUID[Compendium.wng-darktide.journals.JournalEntry.I2LukCwVwzi6Na8q.JournalEntryPage.0TOTc5qUnLmcvJWy#vox-antenna]{通讯天线}（第106页），装到悬吊镇。</p>"
+        }
+      }
+    },
+    "BCi7QT1NBL73lxMZ": {
+      "name": "亵渎之地危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "瘟疫会众",
+          "description": "<p>一名堕落的国教神甫带领大批腐化居民祈祷，嘲弄着帝国信仰。未被腐化的平民正被拖向祭坛。特工可与一个30名@UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{教徒}组成、受一名@UUID[Compendium.wng-core.actors.Actor.x7PCtu6pXcwi3qv3]{教派首领}指挥的集群战斗，也可试图潜行通过，但会获得1腐化与[[1d3]]毁灭点。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "召唤仪式",
+          "description": "<p>特工撞见一群瘟疫@UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{教徒}正在召唤恶魔。仪式接近完成，还需吟唱[[1d6+2]]个行动轮。该集群有[[2d6+10]]名教徒。若有任何教徒活到仪式完成，一名@UUID[Compendium.wng-core.actors.Actor.ZRluoThqFE2wJaFd]{瘟疫使者}便会在喷涌脓液中显现并攻击。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "叛逃灵能者集会",
+          "description": "<p>此区被@UUID[Compendium.wng-core.actors.Actor.NnFVhDIviKarlIAq]{叛逃灵能者}控制。没有其他敌人，只有他们实验留下的焦黑、扭曲残骸。这里有[[1d3+1]]名精通@UUID[Compendium.wng-core.journals.JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#biomancy-discipline]{生化系}的叛逃灵能者，以及[[1d3+1]]名精通@UUID[Compendium.wng-core.journals.JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.a3kO9CDWpBUWHtEr#maleficarum-discipline]{邪术}的叛逃灵能者。所有敌方灵能都以@UUID[Compendium.wng-core.journals.JournalEntry.PA2r8GQau2kyGwCO.JournalEntryPage.OdCxMa95qK4APaWa#transcendent]{超凡}威力等级施放。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "死城",
+          "description": "<p>瘟疫扫过这片密集住宅楼，杀死所有人。特工前进时，尸体却在非自然的生命力下骚动……一个30名瘟疫行者组成的集群发动攻击。小队须通过3次<strong>DN 4生存（意志）检定才能抵达安全处</strong>。每失败一次，再出现一个30名痘疫使者集群。 @UUID[Compendium.wng-core.actors.Actor.D5Is3sEUz4u0bnKs]{瘟疫行者}</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "胆汁之河",
+          "description": "<p>一条由瘟疫污物、放射性废料或亚空间污染物组成的宽河挡住道路。穿越需通过<strong>DN 5体能（力量）检定</strong>。失败的特工须立即进行<strong>DN 5腐化检定</strong>；若再失败，获得一种随机@UUID[Compendium.wng-core.tables.RollTable.5jY4Qiah2VaLmBVT]{轻度变异}。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "腐化医院",
+          "description": "<p>这座医疗设施已变成原有用途的黑暗嘲弄。病人惨叫令恐惧检定DN＋2。特工必须穿过的大厅中，7名@UUID[Compendium.wng-core.actors.Actor.ZRluoThqFE2wJaFd]{瘟疫使者}正在给工作人员“做手术”。它们正全神贯注：<strong>DN 3潜行（敏捷）检定足以伏击全部</strong>7名；若想偷偷溜过，DN则升至7。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "重力扭曲",
+          "description": "<p>亚空间扭曲了此地重力，物体会向左、向右或向上坠落。所有用于辨路的体能（力量）与生存（意志）检定DN增加2。伏击特工的@UUID[Compendium.wng-core.actors.Actor.xdakbi3XKiw0QOXN]{混沌魔物}不受这些惩罚。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "血肉殿堂",
+          "description": "<p>恶魔病原将公民血肉融为一体，铺展开来，用滴血、仍活着的肉覆盖每一处表面。特工经过时，眼球一路跟随，嘴巴无声翕动。特工须进行<strong>DN 5腐化检定（有</strong>“读唇者”天赋者DN 6）。此节点所有恐惧与惊骇检定DN＋3。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "教徒据点",
+          "description": "<p>异端在此建起行动基地。穿过节点需通过3次<strong>DN 4潜行（敏捷）检定</strong>。失败会引来一个20名@UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{教徒}集群和1名@UUID[Compendium.wng-core.actors.Actor.x7PCtu6pXcwi3qv3]{教派首领}伏击（特工可花荣耀点，在第1行动轮攻击）。</p>"
+        }
+      }
+    },
+    "HjHFqtGxVZT1ApYw": {
+      "name": "星界军仓库危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "废弃哨站",
+          "description": "<p>虽已废弃许久，空仓库仍由[[1d6+4]]名@UUID[Compendium.wng-core.actors.Actor.hzLSaz4qXrGDmKvG]{枪械机仆}看守。拥有“星界军”关键词的特工，可尝试<strong>DN 3科技（智力）检定</strong>，提交正确口令，关闭它们后回收利用。 $MILITARUM$</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "已遭摧毁",
+          "description": "<p>这里曾被攻陷，居民遭到屠杀，装备被洗劫一空，随后大军继续前进。但仍有掉队者潜伏阴影中。未通过<strong>DN 4警觉（智力）检定的特工</strong>，会遭到一个[[2d6+3]]名@UUID[Compendium.wng-core.actors.Actor.iIUSS8GWplAD1dpr]{变种人}组成的集群伏击。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "子嗣饥渴",
+          "description": "<p>仓库看似废弃，直到特工发现一场野蛮袭击留下的新鲜血肉与内脏。通过<strong>DN 5调查（智力）检定可看出</strong>，大多数人员是被掳走，而非被杀。罪魁祸首@UUID[Compendium.wng-core.actors.Actor.MWhQPp1lHmVcK3zj]{基因窃取者}仍在这里，它的@UUID[Compendium.wng-core.journals.JournalEntry.FRVB27sYfpzaKBk4.JournalEntryPage.CjmO4CZVuDwUKNPw]{子嗣}仍很饥饿。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "＜地点已删节＞",
+          "description": "<p>这座仓库的用途是最高机密，特工未获进入授权。须通过<strong>DN 7威吓（意志）或说服（魅力）检定</strong>，才能说服人员放行。否则必须绕路（在危险表上重掷）。也可选择与3个装备精良的@UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{星界军士兵}集群交战，每个集群20人。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "偏执堡垒",
+          "description": "<p>仓库驻军向任何胆敢接近的人开火！想进入的特工，必须击败一个由20名@UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{士兵}组成、受一名偏执@UUID[Compendium.wng-core.actors.Actor.87FcraKpmJSZY9Sp]{老兵}指挥的集群。通过<strong>DN 7威吓（意志）或说服（魅力）检定</strong>，可以让老兵从妄想中清醒。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "防化小队驻地",
+          "description": "<p>此仓库专门训练部队应付化学战与有毒环境。训练大厅充满辐射或毒素，须通过<strong>DN 5坚韧检定才能穿过</strong>。失败则视情况进入“@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒}（5）”状态，或承受@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#rad-poison]{中度辐射毒素}。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "民兵驻地",
+          "description": "<p>仓库住着一个排、几乎没受过训练的新兵。通过<strong>DN 7说服（魅力）检定</strong>，特工可说服他们的军士长，派一个20人@UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{士兵}集群前往悬吊镇协助。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "叛徒基地",
+          "description": "<p>仓库看似完全正常，直到特工深入内部，人员才撕下伪装，暴露整座基地已经堕入异端影响！若想逃脱，特工必须与2个各10人的@UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{星界军士兵}集群，以及至少1名固定式@UUID[Compendium.wng-core.actors.Actor.hzLSaz4qXrGDmKvG]{枪械机仆}作战。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "遭到围攻",
+          "description": "<p>仓库正被一群狂妄的@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}进攻。一个10名@UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{星界军士兵}集群，正遭一个20名@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}集群逐步消耗。幸存守军会心怀感激——只要他们仍忠于帝国……</p>"
+        }
+      }
+    },
+    "IcDhsizC5sD7PT43": {
+      "name": "聚居窟收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "走私者藏匿处",
+          "description": "<p>聚居窟墙上一块破开的面板，露出早已废弃的走私藏匿处：一个弹药背包（《怒火与荣耀规则书》第230页），内有2份激光弹药与2份爆弹弹药。 @UUID[Compendium.wng-core.items.Item.Dh1HhVnPaURjpgTR]{弹药背包} @UUID[Compendium.wng-core.items.Item.l0bF4ecLZJsndmjN]{激光} @UUID[Compendium.wng-core.items.Item.Y1Xc0ybqJdgJEFFP]{爆矢}</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "流动商贩",
+          "description": "<p>一盏肮脏的流明灯下，一名有生意头脑的商贩正在出售从聚居窟捡来的货物。他有三件@UUID[Compendium.wng-core.journals.JournalEntry.PHLf9jc4aQR4CjYU.JournalEntryPage.BAypR09P5XLHBI8s#imperial-equipment]{随机}的$IMPERIUM$物品待售，价值均为3或更低（《怒火与荣耀规则书》第236页）。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "隧道菌类",
+          "description": "<p>一丛可食用——虽不怎么开胃——的菌类从破裂水管中长出。它略有致幻性，食用后的一小时内，所有灵能精通（意志）检定获得＋1奖励骰。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "遗落的小饰物",
+          "description": "<p>某个孤独旅人在穿越危险的聚居窟时，不慎将珍贵的@UUID[Compendium.wng-core.tables.RollTable.q2EgY5oLSUcXopfD]{小饰物}掉进巢都的废物里。任选一张小饰物表掷骰（《怒火与荣耀规则书》第247页）。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "遗弃武器",
+          "description": "<p>你们发现一件随机的$IMPERIUM$武器，价值4或更低，沾着很久以前某场交火的血迹，是逃跑的执法者或行星防卫军士兵留下的。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "亲人的猫",
+          "description": "<p>猫叫在隧道壁间回荡，你们遇见一只友善的猫。它蹭着你们的腿，发出呼噜声。特工们恢复[[1d6]]震慑。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "医疗机仆",
+          "description": "<p>在聚居窟的一处岔口，你们遇到一个仍在运作的医疗机仆。它用工具给你们包扎，治疗3承伤并恢复全部震慑。临走时，它悲伤地说：“能带上我吗？求求你们？我好孤单。”</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "修理工具",
+          "description": "<p>一支维护队修补漏损后，把装备留在了这里。你们找到一小瓶@UUID[Compendium.wng-core.items.Item.rqpCvmOM5JqNJX0j]{神圣机油}和一把@UUID[Compendium.wng-core.items.Item.JjxTSDKzy37hRIGd]{复合工具}</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "呼吸器架",
+          "description": "<p>在一条旧通风通道附近，你们发现架子上放着四具@UUID[Compendium.wng-core.items.Item.J6YmCeYT5VQWHuCd]{呼吸器}，正适合过滤特提恩的剧毒物质（《怒火与荣耀规则书》第239页）。</p>"
+        }
+      }
+    },
+    "JvB2ngY4WgpUAujW": {
+      "name": "星界军仓库收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "清点无误",
+          "description": "<p>严谨的记录与详细清单，使仓库物资充足、秩序井然。特工无需掷骰，可取得3份稀有度为普通的弹药。寻找其他物品时，可用调查（智力）检定代替影响力检定，DN等于武器价值。这里只有同时拥有$IMPERIUM$与“星界军”关键词的战争装备。 $ASTRA MILITARUM$</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "机械神甫神龛",
+          "description": "<p>此仓库曾用于维修帝国载具。虽然载具已不见，神圣工具仍能工作。通过<strong>DN 6科技（智力）检定</strong>，可将设备改装成防御工事（第105页）。 @UUID[Compendium.wng-darktide.journals.JournalEntry.I2LukCwVwzi6Na8q.JournalEntryPage.0TOTc5qUnLmcvJWy#defensive-fortifications]{防御工事}</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "军械库",
+          "description": "<p>大量星界军武器库存。特工可取得任意一件价值6及以下、带$IMPERIUM$或“星界军”关键词的武器。这里的库存足以给最多30名悬吊镇居民配发激光枪与破片手雷。 @UUID[Compendium.wng-core.items.Item.fPgdC7ur85iRGKgh]{激光枪} @UUID[Compendium.wng-core.items.Item.oDG9YpSKSiSUFLIY]{破片手雷} $ASTRA MILITARUM$</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "勘测哨站",
+          "description": "<p>这座仓库负责周边地理调查，保存着大量相对较新的勘探数据。特工可绕过一项危险。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "弹药库",
+          "description": "<p>一大批各种类型的弹药。特工可取得任意普通弹药。特殊弹药需要进行调查（智力）检定，DN为弹药价值＋稀有度等级。成功则找到1份该类弹药；可灵活调用卓越标识，每枚额外取得1份。将弹药运至悬吊镇，可建立弹药储备（启动武器防御设施时，忽略第一次异变）。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "帝国战术典籍",
+          "description": "<p>一本摘录多部著名战术论著、专注巢都战的书。持有者可忽略在战斗中掷出的第一次异变（重整前无法再次使用）。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "军事监狱",
+          "description": "<p>逃兵、抗命者和罪行更严重的人被锁在这里等候处决。通过<strong>DN 8说服（魅力）检定</strong>，可说服[[1d6+3]]名饱经风霜的老兵与特工同进退，以保卫悬吊镇换取赎罪机会。 @UUID[Compendium.wng-core.actors.Actor.87FcraKpmJSZY9Sp]{老兵}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "荣耀之地",
+          "description": "<p>一座异端尸体堆成的小山之上，躺着英勇忠诚士兵的遗骸。他们以生命为代价击退了大规模攻势。这里是信仰与职责的纪念碑，是黑暗中一线希望。所有特工恢复[[1d3]]震慑。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "医疗设施",
+          "description": "<p>此哨站曾治疗伤兵，仍有不少有用物资。每名特工可取得一个医疗包。通过<strong>DN 5警觉（智力）检定</strong>，还能找到一剂兴奋剂（可灵活调用卓越标识，额外取得一剂）。 @UUID[Compendium.wng-core.items.Item.mSS6bpYoQb4KilrW]{医疗包} @UUID[Compendium.wng-core.items.Item.513qP2VR5xzozMSY]{兴奋剂}</p>"
+        }
+      }
+    },
+    "L4ODn2xNJOCeYCCS": {
+      "name": "聚居窟危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "反应堆泄漏",
+          "description": "<p>你们爬过特提恩核能心脏的心室，沐浴在放射性光芒中。除非拥有能侦测或屏蔽@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#radiation]{辐射}的装备，否则每名特工都必须通过<strong>DN 4坚韧检定</strong>；失败者承受[[1d3]]致命伤和[[1d6]]震慑。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "电流之怒",
+          "description": "<p>特工经过时，被忽视数代的供电线路向他们倾泻火花与怒火。除非有一名特工通过<strong>DN 6科技（智力）检定</strong>，将电荷导入地面，否则电击对每名特工造成10＋1ED伤害，并带有“剧痛”特性。 @UUID[Compendium.wng-core.journals.JournalEntry.PHLf9jc4aQR4CjYU.JournalEntryPage.AIxlfsU1El7WpfxV#agonising]{剧痛}</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "突然坠落",
+          "description": "<p>特工脚下聚居窟的地板猝然坍塌。除非他们有办法减轻坠落伤害，否则所有人都因这次8米坠落承受1致命伤。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "残骸之雨",
+          "description": "<p>碎石、淤泥或一股零度以下的冷却液从上方浇落。每名特工都因这场工业降雨承受10＋1ED伤害，可照常以毅力转化为震慑。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "拐错了路",
+          "description": "<p>特工没到目的地，反而在特提恩的聚居窟里迷路了。在本表额外掷出一项危险供他们遭遇，并增加1点毁灭。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "艰难跋涉",
+          "description": "<p>走过一段漫长、艰难、汗流浃背的路后，特工们精疲力尽。每名特工获得[[1d6]]震慑，怨言也越积越多。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "未知地带",
+          "description": "<p>建筑坍塌、旧通道遭推平或新隧道开凿，都可能改变特提恩聚居窟的布局。无论特工依靠地图还是方位直觉，如今全已过时。特工下一次导航检定的DN增加2。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "污浊空气",
+          "description": "<p>一团令人窒息的“巢都废气”喷入聚居窟，以恶臭污染物侵入特工身体。毒素不会立即生效，但每名特工下次承受承伤时，便会进入“@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒}”状态。移除该状态需通过<strong>DN 4坚韧或医疗（智力）检定</strong>。若一名特工从现在到下一次修整间未承受承伤，毒素便会无害地排出体外。 @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.alEjIrrIGLshRAV8#respite]{休整}</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "并非独行",
+          "description": "<p>敌意生物将特工逼入死角，引发近距离隧道战。袭击者可能是聚居窟本土的野兽，如@UUID[Compendium.wng-darktide.actors.Actor.haGs0SXbqHBTNXTu]{蛇栈掠行兽}（第38页）或网格跳跃兽（第75页），也可能是恰好经过同一路段的敌方小队。GM指定一名特工进行<strong>DN 6警觉（智力）检定</strong>；若失败，特工们便遭到伏击，每人必须花费1荣耀点，才能在战斗第一个回合行动。 @UUID[Compendium.wng-darktide.actors.Actor.GuH9PHGMNeKE23tc]{网格跳跃兽}</p>"
+        }
+      }
+    },
+    "MSHLLCziVj4hfHN5": {
+      "name": "工业厂区收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "劳工强化设施",
+          "description": "<p>这组机械刀刃与机械臂能为一名特工安装它认为最适合巢都工厂劳作的机械义体，进行“升级”。选择接受这项骇人手术的特工承受[[1d6]]致命伤，且不能在此节点重整。掷[[1d6]]确定获得的义体：（1–2）机械义臂；（3–4）机械义腿；（5）义体呼吸器；（6）心脉替代器。 @UUID[Compendium.wng-core.items.Item.2kbNhfot4D9tQU1O]{义臂} @UUID[Compendium.wng-core.items.Item.U768rngg15fmZYNA]{义腿} @UUID[Compendium.wng-core.items.Item.qzT1vutzRYopWtzu]{义体呼吸器} @UUID[Compendium.wng-core.items.Item.JqeKArmZ4gqZl8u3]{心脏辅助器}</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "危险防护柜",
+          "description": "<p>柜内存放供工人处理毒物泄漏与辐射泄漏的装备：[[1d3]]套防护服（等同虚空服）、一把多用工具，以及一台只能侦测辐射和有害化学品的简易@UUID[Compendium.wng-core.items.Item.ao9aV67Lzcvi03KR]{鸟卜仪}。 @UUID[Compendium.wng-core.items.Item.qLdjDfKqbzVzU0t7]{虚空服} @UUID[Compendium.wng-core.items.Item.JjxTSDKzy37hRIGd]{复合工具}</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "神圣油膏",
+          "description": "<p>墙上嵌着一座欧姆弥赛亚小神龛。按下颅骨，它会喷出芳香的金色油液，用于安抚顽固的机魂。每名特工可取得一剂@UUID[Compendium.wng-core.items.Item.rqpCvmOM5JqNJX0j]{神圣机油}，随后油液便会用尽。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "物资充足的工坊",
+          "description": "<p>这处机械修会工作区有机器、大量贵金属、沉思者零件、小型圣物，以及便于交易的其他高价值小物件。所有特工获得＋1财富。在此进行的任何科技（智力）检定获得＋3d6奖励骰。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "焚烧维护单元",
+          "description": "<p>库房里存着喷火器，供维护工清除管道与隧道内的害兽、孢子和生物性堵塞物。内有[[1d3]]具喷火器和[[2d6]]份喷火器弹药。 @UUID[Compendium.wng-core.items.Item.telJRS8B2dxA7ILp]{火焰喷射器} @UUID[Compendium.wng-core.items.Item.XSDivX9PaA0CiWMG]{火焰喷射器弹药}</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "各向同性充能站",
+          "description": "<p>这根燃料棒是一件强效液态金属储能装置，设计源于早已失落的时代，如今正被用于给各种电池和能量匣充电。特工可为任何便携供电设备充能，并为每件激光武器获得3份弹药。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "弹药藏货",
+          "description": "<p>一批适用于各种武器的弹药与零件。每名特工为一件武器获得1份弹药。另有一件随机物品：自动装弹机、链锯刺刀或猎捕者瞄准镜。 @UUID[Compendium.wng-core.items.Item.Fn6x1DGLGlnuAQeP]{自动装填器} @UUID[Compendium.wng-core.items.Item.XdB9L0JoIEXjWyND]{链锯刺刀} @UUID[Compendium.wng-core.items.Item.j1mPgu7Yvx8rsK8a]{猎物感应瞄具}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "安保密码伺服颅骨",
+          "description": "<p>这个@UUID[Compendium.wng-core.actors.Actor.CcdEM9bli0Sc4xAn]{伺服颅骨}跟随队伍中随机一名特工，让其能接入部分巢都监控系统。在本次游戏余下时间及下一次游戏中，此人所有警觉（智力）检定可加入＋1d6；如愿意，还可用科技技能代替警觉。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "神圣数据板",
+          "description": "<p>这块古老、开裂的数据板仍会闪烁启动，显示只有蛇栈技术神甫才知道的秘密通道和出入口。可用它绕过任意一项危险。 @UUID[Compendium.wng-core.items.Item.9406td13uMAaKNmc]{数据板}</p>"
+        }
+      }
+    },
+    "XhpT8rzhOSigViOA": {
+      "name": "亵渎之地收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "亚空间兴奋剂",
+          "description": "<p>每名特工都能分到一剂兴奋剂。外观完全正常，却已吸收周遭亚空间能量。通过<strong>DN 5灵能精通（意志）检定可认出污染</strong>。使用者恢复[[1d3]]震慑，但须通过<strong>DN 5腐化检定</strong>。 @UUID[Compendium.wng-core.items.Item.513qP2VR5xzozMSY]{兴奋剂}</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "净化烈焰",
+          "description": "<p>特工偶遇一名独自行动的帝皇之泪教会成员，决意用喷火器与链锯剑洗净污秽。特工须通过<strong>DN 7领导力（意志）或学识（智力）检定</strong>，证明自己并非异端。成功获得一名盟友：配喷火器与链锯剑的星界军士兵，面部疤痕使其具“@UUID[Compendium.wng-core.items.Item.YOJXISADzQlwp1Lc]{恐惧}2”。失败则发生战斗。 @UUID[Compendium.wng-darktide.journals.JournalEntry.gw75qKY2yWyaJ4yg.JournalEntryPage.t62C6ISphOX6J8uz#the-church-of-the-emperors-tears]{帝皇之泪教会} @UUID[Compendium.wng-core.items.Item.telJRS8B2dxA7ILp]{火焰喷射器} @UUID[Compendium.wng-core.items.Item.rgcz2ZC60MEM8mao]{链锯剑} @UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{星界军士兵}</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "瘟疫弹药",
+          "description": "<p>特工为自己持有的一件武器找到2份弹药。弹药明显刻着瘟疫之主的印记，并经过改造以输送毒素。除正常伤害外，还会施加“中毒（5）”，但每次射击GM都获得1毁灭点。 @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒（5）}</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "亵渎礼拜堂",
+          "description": "<p>特工发现一座被亵渎的帝国礼拜堂。若能清除污秽，就能取走帝国天鹰，带回悬吊镇充当“@UUID[Compendium.wng-darktide.journals.JournalEntry.I2LukCwVwzi6Na8q.JournalEntryPage.0TOTc5qUnLmcvJWy#shield-of-faith]{信仰之盾}”（第105页）。此举需进行<strong>DN 3腐化检定</strong>。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "腐化油膏",
+          "description": "<p>特工找到[[1d3]]剂@UUID[Compendium.wng-core.items.Item.rqpCvmOM5JqNJX0j]{神圣机油}。它看似正常，却被纳垢之力腐化。需通过<strong>DN 5科技（智力）检定才能察觉</strong>。检定前使用，可为掷骰加入＋1骰，但必定引发异变：警报响起、武器卡壳等等。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "战利品",
+          "description": "<p>两派敌对@UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{教徒}正争夺一把从死去巢都贵族身上拿走的爆矢手枪。每派均有一个[[3d6]]名教徒集群和1名@UUID[Compendium.wng-core.actors.Actor.x7PCtu6pXcwi3qv3]{教派首领}。特工若被看见，双方都会攻击他们。一名特工可通过<strong>DN 5狡猾（魅力）检定</strong>，挑动双方互斗。击败两派后，可取得一把具有“精工打造”升级的爆矢手枪和2份弹药。 @UUID[Compendium.wng-core.items.Item.7b2xcPWBB7up65PM]{爆矢手枪} @UUID[Compendium.wng-core.items.Item.WrLeZYO1xL08TXIK]{精工打造}</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "诅咒链锯剑",
+          "description": "<p>一把闪亮链锯剑深嵌在死去@UUID[Compendium.wng-core.actors.Actor.xdakbi3XKiw0QOXN]{混沌魔物}的血肉中。剑格呈帝国天鹰形状，并具“精工打造”升级。它不显任何腐化，直到首次在战斗中未命中：内藏恶魔便会苏醒，使使用者狂怒。使用者可在自身行动轮开始时通过<strong>DN 5意志检定抵抗</strong>。若狂怒时已无敌人，且结束狂怒的意志检定失败，就会攻击最近的盟友。这可能引发腐化检定。 @UUID[Compendium.wng-core.items.Item.rgcz2ZC60MEM8mao]{链锯剑} @UUID[Compendium.wng-core.items.Item.WrLeZYO1xL08TXIK]{精工打造} @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.x5l2ljTlQGuUEddC]{狂乱}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "可怜的变种人",
+          "description": "<p>小队遇到一大群刚被纳垢触碰而变异的人类。他们的信仰几近崩溃，气氛紧张。通过<strong>DN 7领导力（意志）或说服（魅力）检定</strong>，可劝他们到悬吊镇寻求安全。失败，或放任他们堕入混沌，会产生3毁灭点。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "教派运输队",
+          "description": "<p>特工遇到一队正在运输燃料、弹药、武器或医疗物资的异端。偷偷溜过需通过<strong>DN 3潜行（敏捷）检定</strong>；若想伏击，DN升至5。队伍有30名@UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{教徒}、1名@UUID[Compendium.wng-core.actors.Actor.x7PCtu6pXcwi3qv3]{教派首领}和7名染疫者。运输物资足够为悬吊镇建造一项改良设施，普通货物也足以让每名特工获得＋2财富。 @UUID[Compendium.wng-core.actors.Actor.md0v7fPscWwj42Ik]{染疫者}</p>"
+        }
+      }
+    },
+    "Xn5CPRo8EH5ykJe5": {
+      "name": "帮派地盘危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "群星之子",
+          "description": "<p>巢都帮派中，有些人已染上基因窃取者诅咒。特工遇到[[1d3+4]]名基因窃取者教徒，正试图利用巢都的动乱。 @UUID[Compendium.wng-core.actors.Actor.envwUGE48wWUWE0k]{基因窃取者教徒}</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "无尽黑暗",
+          "description": "<p>巢震与数世纪间不断加重的上层重压，让破败穹顶撕裂，通向下方深渊。特工须通过<strong>DN 4体能（力量）检定</strong>，才能穿越险恶洞穴；否则因坠落承受[[1d6]]致命伤。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "制毒厂",
+          "description": "<p>帮派经营非法制造厂，生产向整座巢都出售的毒品。四处飞溅的危险化学品会引发灼伤与精神失常。特工须通过<strong>DN 4敏捷检定</strong>。失败则承受[[1d3]]致命伤，并进入“妨碍”状态，直至通过<strong>DN 4意志检定</strong>，或由一名特工通过<strong>DN 5医疗（智力）检定进行治疗</strong>。 @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.UOnu7jt3sCCg25Vp]{受阻}</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "气动压碎机",
+          "description": "<p>当地帮派将一台垃圾压缩机改成陷阱。必须通过<strong>DN 5敏捷（</strong>S）检定，否则承受[[1d3]]致命伤。若掷出怒火异变，再额外承受[[1d3]]致命伤。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "帮派战争",
+          "description": "<p>特工撞进巢都敌对帮派间的战斗。双方都不在乎闯入他们地盘的人。参战的每个帮派有[[2d6+3]]名@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "角斗",
+          "description": "<p>特工无意中落入角斗场。若想脱身，必须与[[1d3]]名计时角斗士交战，供帮派取乐。 @UUID[Compendium.wng-core.actors.Actor.Kp0UZ7HTE2G4kjaC]{计时角斗士}</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "交叉火力",
+          "description": "<p>特工被夹在敌对帮派的交叉火力中，必须溜出此区。通过<strong>DN 5潜行（敏捷）检定</strong>，可悄悄绕过交战帮众。失败则被一件武器命中一次；掷[[1d6]]确定武器：（1–3）自动枪；（4–5）爆矢枪；（6）重型机枪。 @UUID[Compendium.wng-core.items.Item.fQCOj3mVrhnIEOty]{自动枪} @UUID[Compendium.wng-core.items.Item.I7yC0O7DawbOznUf]{爆矢枪} @UUID[Compendium.wng-core.items.Item.Lj5G9jQgioy7bpBu]{重型机枪}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "说定就算数",
+          "description": "<p>敌对帮派首领会面交换俘虏，却被特工闯入。气氛紧张，双方互相指责。通过<strong>DN 7说服（魅力）检定可缓和局势</strong>；再通过一次相同DN的说服检定，则可招募[[1d3]]名@UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{渣滓}加入悬吊镇。否则爆发战斗，使用上文“@UUID[Compendium.wng-darktide.journals.JournalEntry.DMC7MMEbYtjpMpTT.JournalEntryPage.xcL5QPoPh4FMsiIN]{帮派战争}”规则。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "火炮阵地",
+          "description": "<p>自动重爆矢枪开始射击。特工须通过<strong>DN 6体能（力量）检定</strong>，成功闪避并进入掩体。失败则被重爆矢枪命中一次。若成功并累计获得4次成功，一名特工便可抵达炮位将其关闭；再通过<strong>DN 7科技（智力）检定</strong>，还可能拆走阵地装备。 @UUID[Compendium.wng-core.items.Item.ut6nsTPR0xL4mfET]{重型爆矢枪} @UUID[Compendium.wng-core.items.Item.ut6nsTPR0xL4mfET]{重型爆矢枪}</p>"
+        }
+      }
+    },
+    "d3QlbFxbiT56WCzv": {
+      "name": "居住聚落危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "摇摇欲坠的住宅楼",
+          "description": "<p>密集的住宅楼仍住着数千工人，但破败结构随时可能因致命巢震倒塌。每名特工须通过<strong>DN 7体能（力量）检定</strong>，穿越楼内的危险；失败则承受[[1d3]]致命伤。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "法外惩罚",
+          "description": "<p>特提恩巢都执法队获准维护莫比亚领主的法律。但有些执法者滥用权力，施以过度体罚。你们必须与他们交涉——<strong>DN 8说服（魅力）检定</strong>——或与[[1d3+2]]名执法者战斗。 @UUID[Compendium.wng-core.actors.Actor.M2I8mm9xdQ6x5FhD]{执法者}</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "迷雾药窟",
+          "description": "<p>绝望而疲惫的公民寻求任何方式，逃避繁重劳动。迷雾药窟始终是诱惑，即使对信仰与决心坚定者也不例外。如果特工们不对吸食者施以援手，就必须通过<strong>DN 3腐化检定</strong>。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "变种人劫掠",
+          "description": "<p>@UUID[Compendium.wng-core.actors.Actor.iIUSS8GWplAD1dpr]{变种人}掠夺者从深巢来到居住聚落，趁叛乱混乱抢夺一切能拿走的物资。特工们须面对[[1d6+3]]名变种人；也可选择无视巢都居民的苦难，此时毁灭点增加[[1d3]]。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "放射性沙尘暴",
+          "description": "<p>巢都外壳的裂缝让有毒沙尘暴灌入，放射性碎屑堆积成堆，威胁着掩埋建筑。特工须通过<strong>DN 5坚韧检定</strong>，否则承受[[1d3]]致命伤。穿有适当防护服的特工可无视沙尘影响。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "污水管爆裂",
+          "description": "<p>破裂管道让整片区域淹成恶臭、不洁的灰水湖。找到安全穿越路线需通过<strong>DN 7生存（意志）检定</strong>。否则，所有特工承受1致命伤，并在下一场遭遇开始时处于@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒}状态。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "毁灭传教士",
+          "description": "<p>一名神甫高声说教，谴责尖塔中腐朽领主给世人带来的苦难。<strong>DN 5智力检定会让特工听出</strong>，这些话语中暗藏着对毁灭之力的崇敬。特工们必须处理这个异端，否则就要进行<strong>DN 3腐化检定</strong>。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "敲诈者",
+          "description": "<p>无良帮众威胁公民，除非交保护费，否则便施以伤害。通过<strong>DN 7说服（魅力）检定</strong>，特工们可说服帮众加入悬吊镇，去追逐赢得财富与荣耀的大好机会。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "暴动！",
+          "description": "<p>巢都秩序崩溃，使住宅楼内饥饿与死亡蔓延。执法队身在别处，动荡扩散，煽动者鼓起民怨。通过<strong>DN 6领导力（魅力）检定</strong>，特工们可驱散暴动。</p>"
+        }
+      }
+    },
+    "e7aYG0SHKMdwKSyh": {
+      "name": "工业厂区危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "被遗忘的制造厂",
+          "description": "<p>古老机器早被遗忘、锈迹斑斑，却仍试图履行神圣职能。磨转的齿轮与排放的废气，使所有警觉（智力）检定DN＋2，正是特工仇敌设置伏击的绝佳地点。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "淹水工厂",
+          "description": "<p>特工必须穿过一座部分淹水的工厂，潜入浑浊污水下，寻找安全通路。没有密闭供气设备的特工都须进行<strong>DN 6体能（力量）检定</strong>，否则承受[[1d3]]致命伤。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "酸液槽",
+          "description": "<p>生锈、坑洼的步道横跨冒着气泡的腐蚀性液体巨槽。每名穿行特工须进行<strong>DN 2敏捷检定</strong>。失败则被酸液溅中，承受[[1d3]]致命伤，并使护甲防护降低1 AP。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "物资转运枢纽",
+          "description": "<p>满载货物的自动货斗沿轨道轰鸣驶过，挡住特工去路。一名特工可尝试<strong>DN 5科技（智力）检定</strong>，改变货斗路线；否则，所有人都得冒险从空隙跃过（<strong>DN 3反应检定）</strong>，失败承受10＋4ED伤害。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "铸造厂",
+          "description": "<p>工人正辛苦为巨炉添料，但一群煽动者试图让他们投向叛军。<strong>DN 6说服（魅力）检定可以阻止工人成为毁灭之力的棋子</strong>。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "机仆清扫",
+          "description": "<p>四名战斗机仆正奉命巡逻隧道，驱逐入侵者。拥有$ADEPTUS MECHANICUS$关键词的特工，可尝试<strong>DN 3领导力（意志）检定</strong>，劝它们解除警戒；否则必须战斗或躲避。 @UUID[Compendium.wng-core.actors.Actor.YYIbblClkOM1azYD]{战斗机仆}</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "弹药厂",
+          "description": "<p>这里堆满炮兵武器的弹药。在此劳作的@UUID[Compendium.wng-core.actors.Actor.iIUSS8GWplAD1dpr]{变种人}已经挣脱束缚，渴望鲜血。任何人用远程武器掷出异变，都会引发连锁反应，对所有在场者造成一次破片导弹命中。 @UUID[Compendium.wng-core.items.Item.FHwIBN0uKcGPMnxn]{破片导弹}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "工人暴动",
+          "description": "<p>一大群愤怒工人正与少数机械修会成员对峙，暴力一触即发。<strong>DN 6威吓（意志）检定可不伤一人地驱散人群</strong>。 @UUID[Compendium.wng-core.actors.Actor.oRTMJxPKCY7Cqlp4]{愤怒工人}</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "轮上碎尸",
+          "description": "<p>叛徒教众正忙着折磨一群忠诚的技术学者，用他们自己的机器将其残忍扯碎。若特工选择不干涉，任凭技术学者受难，就必须全部进行<strong>DN 3腐化检定</strong>。 @UUID[Compendium.wng-core.actors.Actor.vW0KbBBZJUfLNo6e]{叛变教徒}</p>"
+        }
+      }
+    },
+    "fMMjgebPTz3yr9HW": {
+      "name": "网格遭遇",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "伏击",
+          "description": "<p>一个由 10 名腐化莫比亚士兵组成的集群试图伏击特工。他们一开始处于隐蔽状态；特工必须通过 <strong>DN 2 警觉（智力）检定</strong>，才能在战斗的首个回合行动。 @UUID[Compendium.wng-core.actors.Actor.YKHWsp3aYjkVpaps]{莫比亚士兵}</p>"
+        },
+        "EBr9hpCbBZqTGk3F": {
+          "name": "侧射",
+          "description": "<p>一个由 10 名腐化行星防卫军士兵组成的集群，出现在 [[2d10]] 米外一条大致平行的通道上。他们会抓住机会攻击特工，但两条道路会在 50 + [[5d10]] 米后分开。 @UUID[Compendium.wng-darktide.actors.Actor.RYrurxlC4GED9KOV]{行星防卫军士兵}</p>"
+        },
+        "3C4hwV7E9JgJM9o5": {
+          "name": "哨兵",
+          "description": "<p>数量等同于特工人数的腐化行星防卫军士兵分散在一处制高点周围。特工可以尝试悄悄溜过（<strong>DN 2 潜行</strong>〔敏捷〕检定），或迅速将他们消灭。若有士兵活到首个回合结束，他们就会向指挥官报警，特工还将面临一次“追击”（见下文）。 @UUID[Compendium.wng-darktide.actors.Actor.RYrurxlC4GED9KOV]{行星防卫军士兵}</p>"
+        },
+        "bsuHlvDEURUUhgHT": {
+          "name": "追击",
+          "description": "<p>一个由 10 名腐化行星防卫军士兵组成的集群开始追赶特工。他们最初距离 50 米，会紧追不舍。 @UUID[Compendium.wng-darktide.actors.Actor.RYrurxlC4GED9KOV]{行星防卫军士兵}</p>"
+        },
+        "gCzERUcSOU3yFTuO": {
+          "name": "震动",
+          "description": "<p>通道紧邻一台正在运转的大型涡轮，承受着巨大的噪声、震动与剧烈气压变化。接下来 3 个回合，每个回合特工都必须进行 <strong>DN 3 坚韧检定</strong>，失败则受到 [[1d6]] 点震慑。完全密封的护甲让此检定获得 +2d6 奖励。</p>"
+        },
+        "GVtsC0rvbQ1m0NnU": {
+          "name": "网格跳跃兽",
+          "description": "<p>一只@UUID[Compendium.wng-darktide.actors.Actor.GuH9PHGMNeKE23tc]{网格跳跃兽}藏在附近阴暗的凹处，很可能就在特工脚下。它完全隐于视线之外，会试图将队伍中最轻的特工拖入巢穴。</p>"
+        }
+      }
+    },
+    "n4KWkzNRSy4ldVCA": {
+      "name": "隔离区危险",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "变种人城镇",
+          "description": "<p>道路带着特工穿过一座巨大@UUID[Compendium.wng-core.actors.Actor.iIUSS8GWplAD1dpr]{变种人}聚落的中心。他们要么每人献上1财富换取通行，要么与一支庞大的变种人群战斗。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "冷却液排放",
+          "description": "<p>附近发电设施正在向这里排放冷却液，让特工暴露于大量@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.Rez9uM6mTbldXeXx#radiation]{辐射}。每名特工须进行<strong>DN 7坚韧检定</strong>，否则承受[[1d3]]致命伤。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "诡异寂静",
+          "description": "<p>此地尘土遍布、空无一人，看不出为何被隔离。压抑的寂静使特工下一次恐惧检定的DN＋3。</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "巨型门户",
+          "description": "<p>一组用审判庭密码锁住的精金巨门挡住去路。须通过<strong>DN 7学识（智力）检定破解密码</strong>，或<strong>DN 10科技（智力）检定强行接管机器</strong>，才能通行。若失败，遭遇一项聚居窟危险。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "剧毒沼泽",
+          "description": "<p>各种工业污染物汇聚于此，形成有毒沼泽。一名特工可进行<strong>DN 7生存（意志）检定</strong>，寻找安全通路。否则，所有特工承受[[1d3]]致命伤，并在下一场遭遇开始时处于@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒}状态。</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "真菌侵染",
+          "description": "<p>一片无光的巨型真菌丛林在此滋生。直接呼吸空气者须进行<strong>DN 4坚韧检定</strong>，否则身处此地时一直处于@UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.GGlRYHK7gNuXJBZK]{中毒}状态。</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "医疗废物场",
+          "description": "<p>此地堆满本应焚烧、却已经恶臭腐烂的医疗废物。崎岖地面视为困难地形，而且区域内到处都是@UUID[Compendium.wng-core.actors.Actor.D5Is3sEUz4u0bnKs]{瘟疫行者}。 @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.G4In0IxwP7SQC2MW#difficult-terrain]{困难地形}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "受困的灵魂",
+          "description": "<p>特工强行打开一道路障，发现里面有一座小聚落，正于污秽中勉强求生。居民发誓自己是忠诚的帝国公民，根本不知为何遭到隔离。<strong>DN 6调查（智力）检定会发现</strong>，镇中心广场下藏着一座亵渎神龛，还有广泛食人的证据。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "达摩克利斯之剑",
+          "description": "<p>特工必须排空一个装满有毒化学品的巨型容器才能通过，让致命内容物渗入巢都，可能伤害成千上万人。执行此事的特工，须为自己判处灾厄的无辜灵魂进行<strong>DN 6腐化检定</strong>。</p>"
+        }
+      }
+    },
+    "sSwW06Bi6HMPuQDa": {
+      "name": "隔离区收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "禁书馆",
+          "description": "<p>这里的古书收录了自由思想者、激进派与异端的著作。任何拿走或翻阅书籍者，下一次基于智力的检定可加入＋[[3d6]]，但必须进行<strong>DN 4腐化检定</strong>。若小队烧掉这些书，获得1荣耀点。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "屠杀现场",
+          "description": "<p>大堆刚被杀死的士兵尸体见证着某人的胜利。一名特工可进行<strong>DN 4狡猾（魅力）检定搜刮尸体</strong>。每获得1枚标识，可取回一件星界军制式装备（激光枪、能量匣等）。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "隧道侦察兵干尸",
+          "description": "<p>巢都行星防卫军的一名侦察兵独自死在此处黑暗中。保存下来的尸体上，有一副猎捕者护目镜、一具循环呼吸器和一本《帝国步兵振奋手册》。 @UUID[Compendium.wng-core.items.Item.Kw7pOJGegudTy9J5]{猎物感应护目镜} @UUID[Compendium.wng-core.items.Item.J6YmCeYT5VQWHuCd]{循环呼吸器} @UUID[Compendium.wng-core.items.Item.c6FVoY1JkbSd6iLh]{帝国步兵振奋手册}</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "未引爆的炸药",
+          "description": "<p>有人在这里安放了炸弹，却从未引爆。<strong>DN 3科技（智力）检定可将它解除</strong>，留待再用。触发时，爆炸效果等同一枚穿甲导弹。 @UUID[Compendium.wng-core.items.Item.YOwhm6xcXXT7BxDO]{克拉克导弹}</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "制药棚屋",
+          "description": "<p>小棚屋内满是管线，以及装着肮脏液体的罐子。当地异端技师利用巢都污染物制造药剂。这里有[[2d6]]剂受污染的兴奋剂；每用一剂，使用者都须进行<strong>DN 2腐化检定</strong>。 @UUID[Compendium.wng-core.items.Item.513qP2VR5xzozMSY]{兴奋剂}</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "受福圣所",
+          "description": "<p>在腐烂恶秽之间，特工发现一片仿佛奇迹般未受污染的地方。这里曾有一群十字军殉难，他们的神圣力量仍保护着虔信者。在此圣地进行的任何重整，都视为修整。 @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.alEjIrrIGLshRAV8#regroup]{重整} @UUID[Compendium.wng-core.journals.JournalEntry.FWVnJvg0Gy7IMzO7.JournalEntryPage.alEjIrrIGLshRAV8#respite]{休整}</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "抗毒剂",
+          "description": "<p>一小批安瓿上带着一名生物贤者的印记；他曾测试药剂，以保护工人免受污染。共有[[1d6]]剂，每剂在一小时内，为所有抵抗有毒物质的坚韧检定提供＋2d6。</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "传送信标",
+          "description": "<p>这件古老科技遗物破损开裂，但仍有足够能量最后启动一次。启用信标，可让一名替补特工直接传送至小队当前位置，之后信标便会烧毁。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "被俘朝圣者",
+          "description": "<p>笼子里关着一群朝圣者。他们疲惫受伤，信仰却从未动摇；若获释放，就会返回悬吊镇。解救他们，可使每名特工恢复1怒火点。</p>"
+        }
+      }
+    },
+    "ztrdoMukfYfqGclR": {
+      "name": "居住聚落收获",
+      "results": {
+        "u5QsHa3IXwDtaMxM": {
+          "name": "黑诊所",
+          "description": "<p>不受监管的医生开设小型诊所，里面摆着勉强算得上卫生的医疗工具和可疑药物。进行<strong>DN 6说服（魅力）检定</strong>，并加入相当于在场角色最高财富等级的奖励骰；成功后，一名角色可以治疗一处重创，或安装一件机械义体（你得先弄到义体！）。之后掷[[2d6]]：若出现双1，患者承受1致命伤。</p>"
+        },
+        "DVMSn8cAqyGFW2v8": {
+          "name": "菌砖藏货",
+          "description": "<p>你们遇到一批用金属箔包裹的条状菌砖。使用这些藏货，可在与巢都公民交涉的一次说服（魅力）检定中获得＋2d6奖励骰。</p>"
+        },
+        "IKdlfFY0Fn91BkFX": {
+          "name": "糊饭馆",
+          "description": "<p>这里有一家独立食堂，向付得起信用币的人提供比日常配给更有营养的饭菜。你们可以治疗[[1d3+2]]承伤。掷[[2d6]]：若出现双1，一伙[[3d3+2]]名巢都帮众会来挑衅斗殴。 @UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{巢都帮众}</p>"
+        },
+        "qJL2LxvZss065QSV": {
+          "name": "酒馆",
+          "description": "<p>喧闹的酒馆里，疲惫工人借酒浇愁；他们喝的东西，其实更适合拿来给引擎除油。你们可恢复[[1d3]]震慑。</p>"
+        },
+        "X9swbJOke1Cw3CdL": {
+          "name": "垃圾堆",
+          "description": "<p>海量垃圾形成沙丘般的地貌，由腐败物质与生锈金属堆成。角色通过<strong>DN 7警觉（智力）检定后</strong>，掷[[1d6]]；可灵活调用卓越标识来提高结果档位。1–3：获得随机小饰物。4–5：获得一份装填弹药，或一件价值3及以下、稀有度为普通的“帝国”物品。6–7：获得价值5及以下的“帝国”物品。8＋：找到价值8及以下的“帝国”物品，或一批足以武装一个集群的武器（自动枪、激光枪、伐木枪）。若检定失败，承受[[1d3]]承伤。 @UUID[Compendium.wng-core.tables.RollTable.q2EgY5oLSUcXopfD]{小饰物} @UUID[Compendium.wng-core.items.Item.fQCOj3mVrhnIEOty]{自动枪} @UUID[Compendium.wng-core.items.Item.fPgdC7ur85iRGKgh]{激光枪} @UUID[Compendium.wng-core.items.Item.BpQ1EYnjQP61Edvp]{实弹手枪}</p>"
+        },
+        "eXdDGUql3zyj4ouf": {
+          "name": "赤贫的巢都工人",
+          "description": "<p>有些公民遭制度压迫至绝望，只要能逃离工厂苦役，任何机会都愿抓住。通过<strong>DN 6领导力（魅力）检定</strong>，可招募[[1d3]]个巢都帮众集群加入悬吊镇，担任民兵。 @UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{巢都帮众}</p>"
+        },
+        "gAm1DsnxrHE7ehwb": {
+          "name": "搭接电力线",
+          "description": "<p>你们有机会在当地帮派返回前，偷偷给一件激光武器充电。获得1份激光武器弹药。每额外充一件武器，再获得1份弹药，并掷[[1d6]]；4＋时，帮派撞见你们，必须与[[1d3+2]]名巢都帮众战斗。 @UUID[Compendium.wng-core.actors.Actor.Sq1zbt9FD9AKQZ7w]{巢都帮众}</p>"
+        },
+        "BHLqnze5qoRhkyjK": {
+          "name": "钷素罐",
+          "description": "<p>这种强效油料由当地照明行会保管。他们为发给公民的每一小瓶祝圣，让民众沐浴神皇的圣光。获得1份喷火武器弹药。通过<strong>DN 8说服（魅力）检定后</strong>，一整罐燃料及一名行会成员会随你们回到悬吊镇。</p>"
+        },
+        "fi0ZyltYvIjRUfvZ": {
+          "name": "被遗忘的天鹰",
+          "description": "<p>货箱或垃圾堆下躺着一尊被遗忘的天鹰圣像，上面涂满涂鸦。稍加照料和清洗后，这件遗物可在悬吊镇充当“@UUID[Compendium.wng-darktide.journals.JournalEntry.I2LukCwVwzi6Na8q.JournalEntryPage.0TOTc5qUnLmcvJWy#shield-of-faith]{信仰之盾}”（见第105页）。</p>"
+        }
+      }
+    }
+  }
+}

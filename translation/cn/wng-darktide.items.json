@@ -28,7 +28,7 @@
       "description": "<p>每场战斗一次，你和盟友各可进行一次齐射攻击，无需装填。</p>"
     },
     "18Uj4SIKJXk12iNC": {
-      "name": "处刑者姿态",
+      "name": "处决者姿态",
       "description": "<p>每场战斗一次，你可穿过掩护射击且无需承受负面修正。若目标是精英或敌手，该攻击获得等同于你等级的额外伤害骰。</p>"
     },
     "2JPqs2ruCZR1yBn5": {
@@ -85,7 +85,7 @@
       "description": "<p>每场战斗一次，欧格林可使用一次齐射选项进行攻击，且不消耗弹药。</p>"
     },
     "7TrafubZ0WAd00cd": {
-      "name": "闪电链",
+      "name": "惩击",
       "description": "<p>你召来一场亚空间能量驱动的生物电风暴，电流鞭笞敌人，令其肌肉因痉挛而锁死。检定成功时，目标受到10点伤害并陷入束缚。目标每个行动轮开始时，都因神经系统的抽搐而额外受到1点震慑。</p><p>若目标属于集群，按@UUID[Compendium.wng-core.journals.JournalEntry.FRVB27sYfpzaKBk4.JournalEntryPage.N0iQouu2dfYbDOx4#mob-damage]{集群伤害}规则结算，且整个集群陷入束缚。</p><p>目标可花费一个整轮动作进行DN 3坚韧检定。成功则解除自身所受的效果。</p><p></p>",
       "effects": {
         "7uko0tV2ZfAEsTw1": {
@@ -97,16 +97,16 @@
       }
     },
     "7dIDlYEMD6rnQ9Xk": {
-      "name": "宣泄尖啸",
+      "name": "排泄尖叫",
       "description": "<p>你以刺耳的灵能尖啸释放一阵狂乱的亚空间波动。锥形范围内所有活物必须进行DN 5意志检定。失败时，目标受到1[[/r d3]]点震慑并陷入蹒跚，持续到其下一行动轮结束。成功时仅受到1点震慑。</p>",
       "effects": {
         "n4dvCk8QhlrMIy8e": {
-          "name": "宣泄尖啸"
+          "name": "排泄尖叫"
         }
       }
     },
     "9uuyWOcdsv5ZUP80": {
-      "name": "脑爆",
+      "name": "大脑破裂",
       "description": "<p>你用凝聚的亚空间能量攻击目标的大脑。目标必须进行意志对抗检定。失败时，目标无视护甲直接受到[[/r 1d6]]点致命伤。</p>"
     },
     "AQWYPmaZ1OXaPYQ5": {
@@ -145,7 +145,7 @@
       }
     },
     "E27AuKNWR0UOriWv": {
-      "name": "焚燃手雷",
+      "name": "燃烧手雷",
       "effects": {
         "jRmRPStDzKZ7Ji5F": {
           "name": "着火"
@@ -353,14 +353,14 @@
       }
     },
     "QM62g0LIGfPNjECD": {
-      "name": "火力小组",
+      "name": "火力小队",
       "description": "<p>你和半径5米内盟友的远程攻击始终视为已瞄准，即便本行动轮移动过。</p>",
       "effects": {
         "I26A72oMwgGOlDfc": {
-          "name": "火力小组"
+          "name": "火力小队"
         },
         "nvrxxs6KyI5Cxuol": {
-          "name": "火力小组（光环）"
+          "name": "火力小队（光环）"
         }
       }
     },
@@ -368,7 +368,7 @@
       "name": "友爱大石头"
     },
     "SENF8L4rNvw5Iaft": {
-      "name": "先知威仪",
+      "name": "先知存在",
       "description": "<p>每场战斗一次，你和盟友可把一个动作加快一级。整轮动作变为战斗动作，战斗动作变为简单动作，简单动作变为自由动作。</p>"
     },
     "SSukntTNDZTwBixD": {
@@ -388,7 +388,7 @@
       }
     },
     "UNFQQkmdGGx0Avib": {
-      "name": "指挥之声",
+      "name": "指挥命令",
       "description": "<p>以一个简单动作进行一次对抗威吓互动检定。成功时，威胁陷入易伤。每剩余一枚标识，你恢复1点震慑。</p>",
       "effects": {
         "NiPkQmL4ZKPvwNmt": {
@@ -422,7 +422,7 @@
       "name": "力场巨剑"
     },
     "Wj6ZGeouKIXjyly4": {
-      "name": "撕裂者破片手雷",
+      "name": "粉碎破片手雷",
       "effects": {
         "b6uTOAR43XO3zsRo": {
           "name": "流血"
@@ -430,7 +430,7 @@
       }
     },
     "WlzFAT4cyMiGxKSr": {
-      "name": "震撼风暴手雷",
+      "name": "眩晕风暴手雷",
       "effects": {
         "6hL8QeKLPbIwHoUu": {
           "name": "易伤 [2]"
@@ -450,11 +450,11 @@
       }
     },
     "az6vUHrb0SEGX0GM": {
-      "name": "克拉克手雷",
-      "description": "<p>克拉克手雷与破片手雷类似，但其聚能装药外壳内装有更多炸药。这种手雷用于破坏工事和车辆，通常附在目标上，通过定时器或遥控引爆。也曾有陷入绝境的士兵用更传统的方式将它投出去。</p>",
+      "name": "穿甲手雷",
+      "description": "<p>穿甲手雷与破片手雷类似，但其聚能装药外壳内装有更多炸药。这种手雷用于破坏工事和车辆，通常附在目标上，通过定时器或遥控引爆。也曾有陷入绝境的士兵用更传统的方式将它投出去。</p>",
       "effects": {
         "FToVr1VAEm8lIX1h": {
-          "name": "克拉克手雷"
+          "name": "穿甲手雷"
         }
       }
     },
@@ -517,11 +517,11 @@
       }
     },
     "jZ9wyJJcMWoRZR6n": {
-      "name": "生存专家",
+      "name": "生存主义者",
       "description": "<p>你或半径10米内的盟友击杀一名精英或敌手后，击杀者可进行一次无需装填的齐射攻击。每名玩家最多保有一次。</p>",
       "effects": {
         "oJF9XjoHwGyjfMz8": {
-          "name": "生存专家"
+          "name": "生存主义者"
         }
       }
     },
@@ -538,14 +538,14 @@
       }
     },
     "mHX5Y6D2Ex8CwTr0": {
-      "name": "先见",
+      "name": "先见之明",
       "description": "<p>你和半径4米内的盟友可重掷战斗检定触发的重击结果表。</p>",
       "effects": {
         "OdRGtWRUC4gqL95l": {
-          "name": "先见"
+          "name": "先见之明"
         },
         "UgHL3sq6ATKbKIyw": {
-          "name": "先见（光环）"
+          "name": "先见之明（光环）"
         }
       }
     },
@@ -574,16 +574,16 @@
       "name": "欧格林工兵铲"
     },
     "rVppj5tk9fUevzhk": {
-      "name": "坚毅合唱",
+      "name": "心灵之毅合唱团",
       "description": "<p>狂信徒可用一个战斗动作使半径10米内每名盟友恢复[[/r 2d6]]点震慑，溢出的恢复量改为治疗承伤。每次重整或休整之间可用一次，且须有帝皇之敌在场。</p>",
       "effects": {
         "lcoDMjk1SV1IS9oG": {
-          "name": "坚毅合唱"
+          "name": "心灵之毅合唱团"
         }
       }
     },
     "rbiZKPpUnmiAya1h": {
-      "name": "亚空间视觉",
+      "name": "占卜师的凝视",
       "description": "<p>你向亚空间打开心灵之眼，瞥见种种可能的未来。持续维持此能力时，你获得以下效果：</p><ul><li><p>所有攻击掷骰获得等同于等级的额外伤害骰。维持至第二回合时，提高到双倍等级。</p></li><li><p>扩大重击范围。所有检定多掷1颗怒火骰，两颗均为1才发生异变，任一颗为6即可重击。</p></li><li><p>免疫压制与妨碍，因为预见能力能让你保持专注并持续行动。</p></li></ul><p>不断预见未来会消耗精力。维持此能力期间，每回合开始时你受到[[/r 1d3]]＋1点震慑。</p><p></p>",
       "effects": {
         "XcWLgeaTs4WdFXrl": {
@@ -592,14 +592,14 @@
       }
     },
     "w0SrC6DFRIW4KiG1": {
-      "name": "动能威压",
+      "name": "动能存在",
       "description": "<p>你和半径3米内的盟友对精英和敌手攻击时，获得等同于你等级的额外伤害骰。</p>",
       "effects": {
         "0SMfVqu768KdNb5M": {
-          "name": "动能威压（光环）"
+          "name": "动能存在（光环）"
         },
         "TyfWywGTAyUBlotI": {
-          "name": "动能威压"
+          "name": "动能存在"
         }
       }
     },
@@ -625,11 +625,11 @@
       }
     },
     "xLYAemmqAzGJGi9E": {
-      "name": "飞袭",
+      "name": "强袭",
       "description": "<p>你发出一阵能追踪目标的灵能投射物，撕裂裸露的血肉。以目标的防御为难度进行攻击检定。命中时，造成10＋4 ED伤害。</p><p>若目标没有护甲值，攻击还会施加流血（1）。</p><p></p>",
       "effects": {
         "33heU7QAOoHcunWy": {
-          "name": "飞袭"
+          "name": "强袭"
         }
       }
     },

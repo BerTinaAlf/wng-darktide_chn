@@ -4,14 +4,16 @@
   "description": "为《怒火与荣耀》冒险《暗潮：夺回》的 Foundry VTT 资料包提供简体中文翻译。",
   "version": "0.1.1",
   "url": "https://github.com/BerTinaAlf/wng-darktide_chn",
-  "manifest": "https://raw.githubusercontent.com/BerTinaAlf/wng-darktide_chn/main/module.json",
-  "download": "https://github.com/BerTinaAlf/wng-darktide_chn/archive/refs/heads/main.zip",
+  "manifest": "https://github.com/BerTinaAlf/wng-darktide_chn/releases/latest/download/module.json",
+  "download": "https://github.com/BerTinaAlf/wng-darktide_chn/releases/download/v0.1.1/wng-darktide_chn.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
-  "esmodules": ["scripts/init.js"],
+  "esmodules": [
+    "scripts/init.js"
+  ],
   "languages": [
     {
       "lang": "cn",
@@ -30,12 +32,17 @@
       {
         "id": "babele",
         "type": "module",
-        "compatibility": { "minimum": "2.9.1" }
+        "compatibility": {
+          "minimum": "2.9.1"
+        }
       },
       {
         "id": "wng-darktide",
         "type": "module",
-        "compatibility": { "minimum": "7.0.1", "verified": "7.0.1" }
+        "compatibility": {
+          "minimum": "7.0.1",
+          "verified": "7.0.1"
+        }
       }
     ]
   }

@@ -7,12 +7,12 @@
 在 Foundry 设置页打开「附加模组 → 安装模组」，将下方链接粘贴到 Manifest URL。
 
 ```text
-https://raw.githubusercontent.com/BerTinaAlf/wng-darktide_chn/main/module.json
+https://github.com/BerTinaAlf/wng-darktide_chn/releases/latest/download/module.json
 ```
 
-也可以下载 [main 分支的 ZIP](https://github.com/BerTinaAlf/wng-darktide_chn/archive/refs/heads/main.zip)。解压后将 `wng-darktide_chn-main` 文件夹重命名为 `wng-darktide_chn`，再放入 Foundry 用户数据目录的 `Data/modules`。
+也可以从 [GitHub Releases](https://github.com/BerTinaAlf/wng-darktide_chn/releases/latest) 下载 `wng-darktide_chn.zip`，解压后将文件夹放入 Foundry 用户数据目录的 `Data/modules`。
 
-发布新版时，提高 `module.json` 中的 `version` 并推送到 `main`，Foundry 下次检查更新时会读取该分支。
+发布新版时，提高 `module.json` 中的 `version`，创建对应的 GitHub Release，并上传 `module.json` 和 `wng-darktide_chn.zip`。
 
 ## 启用
 
